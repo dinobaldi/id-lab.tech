@@ -1,0 +1,41 @@
+# Come modificare id-lab.tech
+
+Il sito si costruisce da solo: GitHub Pages legge i file di questo repository e, circa un minuto dopo ogni
+modifica, **https://id-lab.tech** è aggiornato. Non serve installare niente: basta il browser.
+
+## Dove sta cosa
+
+| Cosa | File |
+|---|---|
+| un progetto (scheda, abstract, link, immagini) | `_progetti/<nome>.md` |
+| le persone di «Chi siamo» | `_data/persone.yml` |
+| immagini e loghi | cartella `img/` |
+| il modello per un progetto nuovo | `modello-progetto.md` |
+| grafica (colori, spazi) | `assets/stile.css` |
+| struttura della pagina | `index.html` (di solito non serve toccarlo) |
+
+## Modificare un progetto
+1. Apri il file del progetto in `_progetti/` su github.com e premi la **matita** (✏️ «Edit this file»).
+2. Cambia i testi. La parte tra le due righe `---` sono i campi (nome, motto, link…); sotto c'è l'abstract.
+3. Premi **Commit changes…**, scrivi due parole su cosa hai cambiato e conferma.
+4. Dopo un minuto ricarica id-lab.tech. Lo stato della costruzione si vede nella scheda **Actions** del repository
+   (pallino verde = pubblicato; rosso = c'è un errore, e il sito resta com'era).
+
+## Aggiungere un progetto
+1. Apri `modello-progetto.md`, copia tutto il testo.
+2. Vai nella cartella `_progetti`, **Add file → Create new file**, chiamalo per esempio `mio-progetto.md` e incolla.
+3. Compila i campi e l'abstract, scegli `ordine` (la posizione) e `colore`.
+4. Le immagini: cartella `img/` → **Add file → Upload files**. Nel progetto scrivi `img/nome-del-file.jpg`.
+   Meglio JPG larghi circa 1200 px (pesano poco); per i loghi va bene anche SVG o PNG quadrato.
+5. Aggiungi il tuo nome e i tuoi progetti in `_data/persone.yml`.
+
+## Le tre regole per non rompere niente
+- **Gli spazi contano** nei campi: i rientri vanno fatti con 2 spazi, mai con il tasto Tab.
+- Se un testo contiene **due punti** (`:`) o inizia con un simbolo, mettilo tra virgolette: `motto: "Così: funziona"`.
+- Si sbaglia senza paura: ogni versione resta nella cronologia (**History**) e si torna indietro in un attimo.
+
+## Per chi vuole di più
+- Il pulsante **.** (il tasto punto) su github.com apre l'editor completo nel browser, con più file insieme.
+- Con un account GitHub si può lavorare su un ramo e aprire una *pull request*: le modifiche si vedono prima di
+  pubblicarle e gli altri possono commentarle.
+- Per mettere in pausa un progetto senza cancellarlo: `nascosto: true` nel suo file.

@@ -1,0 +1,39 @@
+---
+# ─── MODELLO: copia questo file in _progetti/ con un nome nuovo (es. _progetti/mio-progetto.md) ───
+# Le righe che iniziano con # sono commenti: si possono lasciare o togliere.
+ordine: 3                       # posizione nella pagina: 1 = primo, 2 = secondo…
+nome: Nome del progetto
+colore: "#fbbf24"               # colore della scheda (codice esadecimale, es. da https://htmlcolorcodes.com)
+logo: img/mio-logo.svg          # immagine quadrata caricata nella cartella img/ (facoltativa)
+# sfondo_logo: "#ffffff"        # colore dietro al logo (facoltativo)
+stato: in sviluppo              # es. «idea», «prototipo», «v1.0»
+motto: Una frase che dice cosa fa il progetto.
+punti:                          # 2-4 punti forti (facoltativi)
+  - primo punto
+  - secondo punto
+tag: [Python, Arduino, Blender] # tecnologie usate
+a_cura_di: Luca
+link:                           # pulsanti in fondo alla scheda
+  - testo: GitHub ↗
+    url: https://github.com/utente/progetto
+    principale: true            # il pulsante colorato (uno solo)
+  - testo: Demo
+    url: https://esempio.it
+vetrina:                        # immagine grande a destra (facoltativa)
+  immagine: img/mio-progetto.jpg
+  testo_alternativo: Cosa si vede nell'immagine
+  didascalia: Una riga sotto l'immagine
+# pagine:                       # tessere con le pagine del progetto (facoltative)
+#   - titolo: Prima pagina
+#     url: https://…
+#     immagine: img/pagina1.jpg
+#     testo: Due righe che spiegano la pagina.
+#     vai: apri →
+# nota: Una riga finale, anche con [link](https://…).
+# nascosto: true                # mette in pausa la scheda senza cancellarla
+---
+Qui va l'**abstract**: due paragrafi che spiegano il progetto a chi non lo conosce.
+Che problema risolve, come funziona, cosa si è imparato facendolo.
+
+Si scrive in testo normale. Una riga vuota separa i paragrafi; **grassetto**, *corsivo* e
+[link](https://id-lab.tech) si fanno così.

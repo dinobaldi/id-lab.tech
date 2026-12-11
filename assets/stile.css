@@ -1,0 +1,124 @@
+:root {
+    --fondo: #0b1016; --carta: rgba(255,255,255,.035); --bordo: rgba(148,163,184,.16);
+    --testo: #e6edf3; --tenue: #93a1b0; --menta: #5eead4; --viola: #a78bfa; --ambra: #fbbf24;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--testo);
+         background: var(--fondo); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  /* griglia tecnica di sfondo che sfuma verso il basso */
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background-image: linear-gradient(var(--bordo) 1px, transparent 1px), linear-gradient(90deg, var(--bordo) 1px, transparent 1px);
+    background-size: 44px 44px; opacity: .35;
+    mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 30%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 30%, transparent 75%); }
+  body::after { content: ""; position: fixed; z-index: -1; pointer-events: none; width: 900px; height: 600px;
+    left: 50%; top: -320px; transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(94,234,212,.16), rgba(167,139,250,.08) 55%, transparent); }
+  a { color: inherit; }
+  .contenitore { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header.barra { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+  .marchio { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--mono);
+             font-weight: 700; letter-spacing: .06em; font-size: 15px; }
+  .marchio img { width: 30px; height: 30px; }
+  .marchio .punto { color: var(--menta); }
+  nav a { font-family: var(--mono); font-size: 13px; color: var(--tenue); text-decoration: none; margin-left: 22px; }
+  nav a:hover { color: var(--menta); }
+
+  .eroe { padding: 72px 0 56px; }
+  .etichetta { font-family: var(--mono); font-size: 12.5px; color: var(--menta); letter-spacing: .12em; text-transform: uppercase; }
+  .etichetta::before { content: "// "; color: var(--tenue); }
+  h1 { font-size: clamp(2.6rem, 7vw, 4.8rem); line-height: 1.02; margin: 16px 0 20px; letter-spacing: -.035em; font-weight: 750; }
+  h1 .grad { background: linear-gradient(92deg, var(--menta), var(--viola)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sotto { font-size: clamp(1.05rem, 2.2vw, 1.25rem); color: var(--tenue); max-width: 640px; margin: 0; }
+  .prompt { margin-top: 30px; display: inline-flex; flex-wrap: wrap; gap: 10px; align-items: center; font-family: var(--mono); font-size: 13.5px;
+            color: var(--tenue); border: 1px solid var(--bordo); border-radius: 999px; padding: 8px 16px; background: var(--carta); }
+  .prompt b { color: var(--menta); font-weight: 500; }
+  .cursore { display: inline-block; width: 8px; height: 15px; background: var(--menta); animation: lampeggia 1.1s steps(1) infinite; vertical-align: -2px; }
+  @keyframes lampeggia { 50% { opacity: 0; } }
+
+  section { padding: 40px 0; }
+  h2 { font-size: 1.6rem; letter-spacing: -.02em; margin: 8px 0 26px; font-weight: 700; }
+  .griglia { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); gap: 20px; }
+
+  .progetto { --accento: var(--menta); position: relative; display: flex; flex-direction: column; gap: 14px; padding: 26px; border-radius: 18px;
+              background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)); border: 1px solid var(--bordo);
+              transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; overflow: hidden; }
+  .progetto::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: var(--accento); opacity: .8; }
+  .progetto:hover { border-color: color-mix(in srgb, var(--accento) 45%, transparent);
+                    box-shadow: 0 18px 50px -22px color-mix(in srgb, var(--accento) 60%, transparent); }
+  .testa { display: flex; align-items: center; gap: 14px; }
+  .testa img { width: 56px; height: 56px; border-radius: 14px; background: var(--sfondo-logo, rgba(255,255,255,.92)); padding: 5px; }
+  .testa h3 { margin: 0; font-size: 1.45rem; letter-spacing: -.02em; }
+  .stato { font-family: var(--mono); font-size: 11.5px; color: var(--accento); border: 1px solid color-mix(in srgb, var(--accento) 40%, transparent);
+           border-radius: 999px; padding: 1px 9px; white-space: nowrap; }
+  .motto { margin: 0; color: var(--testo); font-weight: 500; }
+  .progetto p.desc { margin: 0; color: var(--tenue); font-size: .97rem; }
+  .punti { list-style: none; padding: 0; margin: 2px 0 0; display: grid; gap: 6px; font-size: .93rem; color: var(--tenue); }
+  .punti li::before { content: "›"; color: var(--accento); font-family: var(--mono); margin-right: 8px; font-weight: 700; }
+  .tag { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag span { font-family: var(--mono); font-size: 11.5px; color: var(--tenue); background: rgba(148,163,184,.08);
+              border: 1px solid var(--bordo); border-radius: 6px; padding: 2px 8px; }
+  .link { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+  .link a { font-family: var(--mono); font-size: 13px; text-decoration: none; padding: 8px 14px; border-radius: 10px;
+            border: 1px solid var(--bordo); background: rgba(255,255,255,.03); transition: border-color .15s, color .15s; }
+  .link a:hover { border-color: var(--accento); color: var(--accento); }
+  .link a.primario { background: color-mix(in srgb, var(--accento) 14%, transparent); border-color: color-mix(in srgb, var(--accento) 45%, transparent); color: var(--accento); }
+  .chi { font-family: var(--mono); font-size: 12px; color: var(--tenue); }
+  .chi b { color: var(--testo); font-weight: 500; }
+
+  .prossimo { --accento: var(--ambra); border-style: dashed; background: transparent; justify-content: center; align-items: flex-start; }
+  .prossimo::before { display: none; }
+  .prossimo .simbolo { font-family: var(--mono); font-size: 2.2rem; color: var(--ambra); line-height: 1; }
+
+
+  /* schede larghe dei progetti */
+  .elenco-progetti { display: grid; gap: 26px; }
+  .corpo { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 30px; align-items: start; }
+  .testo { display: flex; flex-direction: column; gap: 14px; }
+  .abstract { border-left: 2px solid color-mix(in srgb, var(--accento) 55%, transparent); padding: 2px 0 2px 16px; }
+  .abstract p { margin: 0 0 10px; color: #c3ccd6; font-size: .98rem; }
+  .abstract p:last-child { margin-bottom: 0; }
+  .abstract a { color: var(--accento); }
+  .abs-tit { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--accento); margin-bottom: 6px; }
+  .vetrina { margin: 0; position: sticky; top: 20px; }
+  .vetrina img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--bordo); aspect-ratio: 16 / 10; object-fit: cover;
+                 box-shadow: 0 20px 60px -30px color-mix(in srgb, var(--accento) 70%, transparent); background: #05080c; }
+  .vetrina figcaption { font-family: var(--mono); font-size: 11.5px; color: var(--tenue); margin-top: 8px; }
+  .sottopagine { margin-top: 8px; padding-top: 22px; border-top: 1px solid var(--bordo); }
+  .tessere { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; margin-top: 6px; }
+  .tessera { display: flex; flex-direction: column; text-decoration: none; border-radius: 14px; overflow: hidden; border: 1px solid var(--bordo);
+             background: rgba(255,255,255,.025); transition: border-color .15s, transform .15s; }
+  .tessera:hover { border-color: var(--accento); transform: translateY(-2px); }
+  .tessera img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #05080c; }
+  .tessera > div { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .tessera b { font-size: 1.02rem; }
+  .tessera p { margin: 0; color: var(--tenue); font-size: .9rem; }
+  .tessera .vai { margin-top: auto; font-family: var(--mono); font-size: 12.5px; color: var(--accento); }
+  .grazie { margin: 14px 0 0; color: var(--tenue); font-size: .9rem; }
+  .grazie a { color: var(--accento); }
+  .prossimo { flex-direction: row; align-items: center; gap: 22px; min-height: 0; }
+  @media (max-width: 860px) { .corpo { grid-template-columns: 1fr; } .vetrina { position: static; order: -1; } }
+
+  .valori { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px; }
+  .valore { padding: 20px; border-radius: 14px; border: 1px solid var(--bordo); background: var(--carta); }
+  .valore .n { font-family: var(--mono); color: var(--menta); font-size: 12.5px; }
+  .valore h4 { margin: 6px 0; font-size: 1.05rem; }
+  .valore p { margin: 0; color: var(--tenue); font-size: .93rem; }
+
+  .squadra { display: flex; flex-wrap: wrap; gap: 14px; }
+  .persona { display: flex; align-items: center; gap: 12px; padding: 12px 18px 12px 12px; border-radius: 999px; border: 1px solid var(--bordo); background: var(--carta); }
+  .iniziale { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-family: var(--mono); font-weight: 700;
+              color: #0b1016; background: linear-gradient(135deg, var(--menta), var(--viola)); }
+  .persona small { display: block; color: var(--tenue); font-size: 12.5px; line-height: 1.3; }
+
+  footer { border-top: 1px solid var(--bordo); margin-top: 48px; padding: 28px 0 40px; color: var(--tenue); font-size: 13.5px;
+           display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-family: var(--mono); }
+  footer a { color: var(--tenue); text-decoration: none; } footer a:hover { color: var(--menta); }
+
+  @media (max-width: 560px) { nav { display: none; } .eroe { padding-top: 40px; } .progetto { padding: 22px; } }
+  @media (prefers-reduced-motion: reduce) { .cursore { animation: none; } .progetto { transition: none; } }
+
+  .grazie p { margin: 0; }

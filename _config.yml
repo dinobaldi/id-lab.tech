@@ -1,0 +1,14 @@
+# Impostazioni del sito id-lab.tech (GitHub Pages lo costruisce con Jekyll a ogni modifica)
+title: ID Lab
+description: Progetti fatti per passione.
+lang: it
+
+# Ogni progetto è un file in _progetti/ (vedi COME-MODIFICARE.md)
+collections:
+  progetti:
+    output: false
+
+exclude:
+  - README.md
+  - COME-MODIFICARE.md
+  - modello-progetto.md
