@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="t">
+  <title id="t">Nottola</title>
+  <defs><radialGradient id="l" cx="40%" cy="38%" r="65%"><stop offset="0" stop-color="#f4f1ff"/><stop offset="1" stop-color="#b9b0ef"/></radialGradient></defs>
+  <circle cx="100" cy="100" r="78" fill="url(#l)" opacity=".95"/>
+  <circle cx="128" cy="74" r="9" fill="#9d93dd" opacity=".35"/><circle cx="72" cy="132" r="13" fill="#9d93dd" opacity=".3"/><circle cx="140" cy="128" r="6" fill="#9d93dd" opacity=".35"/>
+  <path fill="#1b1640" d="M100 92c-4-8-11-9-15-6 2-6 0-12-4-15-7 9-24 12-38 9 6 9 9 21 7 31 6-5 14-6 20-2 2-7 8-10 14-8 4 1 7 5 8 10l8 5 8-5c1-5 4-9 8-10 6-2 12 1 14 8 6-4 14-3 20 2-2-10 1-22 7-31-14 3-31 0-38-9-4 3-6 9-4 15-4-3-11-2-15 6z"/>
+  <path fill="#1b1640" d="M95 88l-3-8 6 5h4l6-5-3 8z"/>
+</svg>

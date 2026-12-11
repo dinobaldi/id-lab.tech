@@ -3,23 +3,212 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ID Lab</title>
-<meta name="description" content="ID Lab — laboratorio di progetti. Sito in costruzione.">
+<title>ID Lab · progetti fatti per passione</title>
+<meta name="description" content="ID Lab raccoglie i progetti che sviluppiamo in famiglia, per passione e per imparare: Labellula, Nottola e quelli che verranno.">
+<meta property="og:title" content="ID Lab · progetti fatti per passione">
+<meta property="og:description" content="Software libero e sperimentazioni: Labellula, Nottola e quelli che verranno.">
+<meta property="og:url" content="https://id-lab.tech/">
+<meta name="theme-color" content="#0b1016">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <style>
-  :root { color-scheme: light dark; }
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-         font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-         background: #0f1419; color: #e6e6e6; }
-  main { text-align: center; padding: 2rem; }
-  h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); margin: 0; letter-spacing: -0.02em; }
-  h1 span { color: #4fc3a1; }
-  p { color: #9aa5b1; font-size: 1.1rem; margin-top: 1rem; }
+  :root {
+    --fondo: #0b1016; --carta: rgba(255,255,255,.035); --bordo: rgba(148,163,184,.16);
+    --testo: #e6edf3; --tenue: #93a1b0; --menta: #5eead4; --viola: #a78bfa; --ambra: #fbbf24;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--testo);
+         background: var(--fondo); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  /* griglia tecnica di sfondo che sfuma verso il basso */
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background-image: linear-gradient(var(--bordo) 1px, transparent 1px), linear-gradient(90deg, var(--bordo) 1px, transparent 1px);
+    background-size: 44px 44px; opacity: .35;
+    mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 30%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 30%, transparent 75%); }
+  body::after { content: ""; position: fixed; z-index: -1; pointer-events: none; width: 900px; height: 600px;
+    left: 50%; top: -320px; transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(94,234,212,.16), rgba(167,139,250,.08) 55%, transparent); }
+  a { color: inherit; }
+  .contenitore { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header.barra { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+  .marchio { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--mono);
+             font-weight: 700; letter-spacing: .06em; font-size: 15px; }
+  .marchio img { width: 30px; height: 30px; }
+  .marchio .punto { color: var(--menta); }
+  nav a { font-family: var(--mono); font-size: 13px; color: var(--tenue); text-decoration: none; margin-left: 22px; }
+  nav a:hover { color: var(--menta); }
+
+  .eroe { padding: 72px 0 56px; }
+  .etichetta { font-family: var(--mono); font-size: 12.5px; color: var(--menta); letter-spacing: .12em; text-transform: uppercase; }
+  .etichetta::before { content: "// "; color: var(--tenue); }
+  h1 { font-size: clamp(2.6rem, 7vw, 4.8rem); line-height: 1.02; margin: 16px 0 20px; letter-spacing: -.035em; font-weight: 750; }
+  h1 .grad { background: linear-gradient(92deg, var(--menta), var(--viola)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sotto { font-size: clamp(1.05rem, 2.2vw, 1.25rem); color: var(--tenue); max-width: 640px; margin: 0; }
+  .prompt { margin-top: 30px; display: inline-flex; flex-wrap: wrap; gap: 10px; align-items: center; font-family: var(--mono); font-size: 13.5px;
+            color: var(--tenue); border: 1px solid var(--bordo); border-radius: 999px; padding: 8px 16px; background: var(--carta); }
+  .prompt b { color: var(--menta); font-weight: 500; }
+  .cursore { display: inline-block; width: 8px; height: 15px; background: var(--menta); animation: lampeggia 1.1s steps(1) infinite; vertical-align: -2px; }
+  @keyframes lampeggia { 50% { opacity: 0; } }
+
+  section { padding: 40px 0; }
+  h2 { font-size: 1.6rem; letter-spacing: -.02em; margin: 8px 0 26px; font-weight: 700; }
+  .griglia { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); gap: 20px; }
+
+  .progetto { position: relative; display: flex; flex-direction: column; gap: 14px; padding: 26px; border-radius: 18px;
+              background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)); border: 1px solid var(--bordo);
+              transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; overflow: hidden; }
+  .progetto::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: var(--accento); opacity: .8; }
+  .progetto:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accento) 45%, transparent);
+                    box-shadow: 0 18px 50px -22px color-mix(in srgb, var(--accento) 60%, transparent); }
+  .progetto.labellula { --accento: var(--menta); }
+  .progetto.nottola { --accento: var(--viola); }
+  .testa { display: flex; align-items: center; gap: 14px; }
+  .testa img { width: 56px; height: 56px; border-radius: 14px; background: rgba(255,255,255,.92); padding: 6px; }
+  .nottola .testa img { background: #1b1640; padding: 4px; }
+  .testa h3 { margin: 0; font-size: 1.45rem; letter-spacing: -.02em; }
+  .stato { font-family: var(--mono); font-size: 11.5px; color: var(--accento); border: 1px solid color-mix(in srgb, var(--accento) 40%, transparent);
+           border-radius: 999px; padding: 1px 9px; white-space: nowrap; }
+  .motto { margin: 0; color: var(--testo); font-weight: 500; }
+  .progetto p.desc { margin: 0; color: var(--tenue); font-size: .97rem; }
+  .punti { list-style: none; padding: 0; margin: 2px 0 0; display: grid; gap: 6px; font-size: .93rem; color: var(--tenue); }
+  .punti li::before { content: "›"; color: var(--accento); font-family: var(--mono); margin-right: 8px; font-weight: 700; }
+  .tag { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag span { font-family: var(--mono); font-size: 11.5px; color: var(--tenue); background: rgba(148,163,184,.08);
+              border: 1px solid var(--bordo); border-radius: 6px; padding: 2px 8px; }
+  .link { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+  .link a { font-family: var(--mono); font-size: 13px; text-decoration: none; padding: 8px 14px; border-radius: 10px;
+            border: 1px solid var(--bordo); background: rgba(255,255,255,.03); transition: border-color .15s, color .15s; }
+  .link a:hover { border-color: var(--accento); color: var(--accento); }
+  .link a.primario { background: color-mix(in srgb, var(--accento) 14%, transparent); border-color: color-mix(in srgb, var(--accento) 45%, transparent); color: var(--accento); }
+  .chi { font-family: var(--mono); font-size: 12px; color: var(--tenue); }
+  .chi b { color: var(--testo); font-weight: 500; }
+
+  .prossimo { --accento: var(--ambra); border-style: dashed; background: transparent; justify-content: center; align-items: flex-start; min-height: 260px; }
+  .prossimo::before { display: none; }
+  .prossimo .simbolo { font-family: var(--mono); font-size: 2.2rem; color: var(--ambra); line-height: 1; }
+
+  .valori { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px; }
+  .valore { padding: 20px; border-radius: 14px; border: 1px solid var(--bordo); background: var(--carta); }
+  .valore .n { font-family: var(--mono); color: var(--menta); font-size: 12.5px; }
+  .valore h4 { margin: 6px 0; font-size: 1.05rem; }
+  .valore p { margin: 0; color: var(--tenue); font-size: .93rem; }
+
+  .squadra { display: flex; flex-wrap: wrap; gap: 14px; }
+  .persona { display: flex; align-items: center; gap: 12px; padding: 12px 18px 12px 12px; border-radius: 999px; border: 1px solid var(--bordo); background: var(--carta); }
+  .iniziale { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-family: var(--mono); font-weight: 700;
+              color: #0b1016; background: linear-gradient(135deg, var(--menta), var(--viola)); }
+  .persona small { display: block; color: var(--tenue); font-size: 12.5px; line-height: 1.3; }
+
+  footer { border-top: 1px solid var(--bordo); margin-top: 48px; padding: 28px 0 40px; color: var(--tenue); font-size: 13.5px;
+           display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-family: var(--mono); }
+  footer a { color: var(--tenue); text-decoration: none; } footer a:hover { color: var(--menta); }
+
+  @media (max-width: 560px) { nav { display: none; } .eroe { padding-top: 40px; } .progetto { padding: 22px; } }
+  @media (prefers-reduced-motion: reduce) { .cursore { animation: none; } .progetto { transition: none; } }
 </style>
 </head>
 <body>
-<main>
-  <h1>ID <span>Lab</span></h1>
-  <p>Laboratorio di progetti — sito in costruzione.</p>
-</main>
+<div class="contenitore">
+  <header class="barra">
+    <a class="marchio" href="#"><img src="img/favicon.svg" alt="">ID<span class="punto">·</span>LAB</a>
+    <nav aria-label="Sezioni"><a href="#progetti">progetti</a><a href="#come">come lavoriamo</a><a href="#chi">chi siamo</a></nav>
+  </header>
+
+  <main>
+    <section class="eroe">
+      <div class="etichetta">laboratorio di famiglia</div>
+      <h1>Progetti fatti<br><span class="grad">per passione.</span></h1>
+      <p class="sotto">ID Lab raccoglie il software e le sperimentazioni che sviluppiamo nel tempo libero, per curiosità e per imparare:
+        intelligenza artificiale in locale, fotografia, astronomia. Tutto libero e aperto, quando possibile.</p>
+      <div class="prompt"><b>$</b> ls ./progetti <span>→ 2 attivi, altri in arrivo</span> <span class="cursore" aria-hidden="true"></span></div>
+    </section>
+
+    <section id="progetti">
+      <div class="etichetta">progetti</div>
+      <h2>Su cosa stiamo lavorando</h2>
+      <div class="griglia">
+
+        <article class="progetto labellula">
+          <div class="testa">
+            <img src="img/labellula.svg" alt="Logo di Labellula" width="56" height="56">
+            <div><h3>Labellula</h3><span class="stato">v0.3 · 0.4 in sviluppo</span></div>
+          </div>
+          <p class="motto">Cataloga archivi fotografici con l'AI, sul tuo computer.</p>
+          <p class="desc">Un modello che «guarda» le foto scrive accanto a ognuna una scheda leggibile: titolo, descrizione, testi visibili,
+            luogo e periodo con la fonte di ogni dato. Poi le cerchi per parole e per significato. Nessuna foto lascia il computer.</p>
+          <ul class="punti">
+            <li>schede in testo semplice, accanto alle foto, sempre tue</li>
+            <li>ricerca per parole e per significato, in 5 lingue</li>
+            <li>bozze di schede ICCD per musei e archivi</li>
+          </ul>
+          <div class="tag"><span>Python</span><span>Ollama</span><span>Qwen-VL</span><span>SigLIP</span><span>AGPL-3.0</span></div>
+          <div class="chi">a cura di <b>Dino</b> · nata per <a href="https://ctrlalt.museum/" target="_blank" rel="noopener">ctrlalt.museum</a></div>
+          <div class="link">
+            <a class="primario" href="https://github.com/dinobaldi/labellula" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://github.com/dinobaldi/labellula/releases" target="_blank" rel="noopener">Versioni</a>
+          </div>
+        </article>
+
+        <article class="progetto nottola">
+          <div class="testa">
+            <img src="img/nottola.svg" alt="Logo di Nottola" width="56" height="56">
+            <div><h3>Nottola</h3><span class="stato">sperimentale</span></div>
+          </div>
+          <p class="motto">Astrofotografia con gli smart telescope, misurata e raccontata.</p>
+          <p class="desc">Elaborazione automatica delle notti di osservazione, confronti tra programmi sulle stesse riprese,
+            misure del cielo dai dati e una camera all-sky sempre accesa. Il passo successivo: una guida didattica per chi comincia.</p>
+          <ul class="punti">
+            <li>AstroWizard contro Siril, oggetto per oggetto</li>
+            <li>studio di M 33: montatura altazimutale e polare</li>
+            <li>cielo all-sky: ultima immagine e timelapse</li>
+          </ul>
+          <div class="tag"><span>Seestar S50</span><span>Siril</span><span>Python</span><span>INDI</span><span>Raspberry Pi</span></div>
+          <div class="chi">a cura di <b>Dino</b></div>
+          <div class="link">
+            <a class="primario" href="https://dinobaldi.github.io/nottola/" target="_blank" rel="noopener">Confronto ↗</a>
+            <a href="https://dinobaldi.github.io/nottola/m33/" target="_blank" rel="noopener">M 33</a>
+            <a href="https://dinobaldi.github.io/nottola-allsky/" target="_blank" rel="noopener">All-sky</a>
+            <a href="https://github.com/dinobaldi/nottola" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+
+        <article class="progetto prossimo">
+          <div class="simbolo">+_</div>
+          <h3 style="margin:0">Il prossimo progetto</h3>
+          <p class="desc">Lo spazio è pronto: il laboratorio è aperto a tutta la famiglia e qui arriveranno anche i progetti di Luca e Matteo.</p>
+          <div class="chi">stato: <b>in incubazione</b></div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="come">
+      <div class="etichetta">come lavoriamo</div>
+      <h2>Tre regole semplici</h2>
+      <div class="valori">
+        <div class="valore"><div class="n">01</div><h4>Per imparare</h4><p>Ogni progetto nasce da una curiosità e diventa un modo per imparare qualcosa di nuovo, insieme.</p></div>
+        <div class="valore"><div class="n">02</div><h4>In locale, prima di tutto</h4><p>I dati restano a chi li possiede: dove si può, tutto gira sul proprio computer.</p></div>
+        <div class="valore"><div class="n">03</div><h4>Aperto</h4><p>Codice libero e risultati pubblici, così chiunque può riusarli, controllarli e migliorarli.</p></div>
+      </div>
+    </section>
+
+    <section id="chi">
+      <div class="etichetta">chi siamo</div>
+      <h2>Un laboratorio di famiglia</h2>
+      <div class="squadra">
+        <div class="persona"><span class="iniziale">D</span><div><b>Dino</b><small>Labellula · Nottola</small></div></div>
+        <div class="persona"><span class="iniziale">L</span><div><b>Luca</b><small>progetti in arrivo</small></div></div>
+        <div class="persona"><span class="iniziale">M</span><div><b>Matteo</b><small>progetti in arrivo</small></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 ID Lab · fatto per passione</span>
+    <span><a href="https://github.com/dinobaldi" target="_blank" rel="noopener">github.com/dinobaldi</a></span>
+  </footer>
+</div>
 </body>
 </html>
