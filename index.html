@@ -60,7 +60,7 @@
               background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)); border: 1px solid var(--bordo);
               transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; overflow: hidden; }
   .progetto::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: var(--accento); opacity: .8; }
-  .progetto:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accento) 45%, transparent);
+  .progetto:hover { border-color: color-mix(in srgb, var(--accento) 45%, transparent);
                     box-shadow: 0 18px 50px -22px color-mix(in srgb, var(--accento) 60%, transparent); }
   .progetto.labellula { --accento: var(--menta); }
   .progetto.nottola { --accento: var(--viola); }
@@ -85,9 +85,38 @@
   .chi { font-family: var(--mono); font-size: 12px; color: var(--tenue); }
   .chi b { color: var(--testo); font-weight: 500; }
 
-  .prossimo { --accento: var(--ambra); border-style: dashed; background: transparent; justify-content: center; align-items: flex-start; min-height: 260px; }
+  .prossimo { --accento: var(--ambra); border-style: dashed; background: transparent; justify-content: center; align-items: flex-start; }
   .prossimo::before { display: none; }
   .prossimo .simbolo { font-family: var(--mono); font-size: 2.2rem; color: var(--ambra); line-height: 1; }
+
+
+  /* schede larghe dei progetti */
+  .elenco-progetti { display: grid; gap: 26px; }
+  .corpo { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 30px; align-items: start; }
+  .testo { display: flex; flex-direction: column; gap: 14px; }
+  .abstract { border-left: 2px solid color-mix(in srgb, var(--accento) 55%, transparent); padding: 2px 0 2px 16px; }
+  .abstract p { margin: 0 0 10px; color: #c3ccd6; font-size: .98rem; }
+  .abstract p:last-child { margin-bottom: 0; }
+  .abstract a { color: var(--accento); }
+  .abs-tit { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--accento); margin-bottom: 6px; }
+  .vetrina { margin: 0; position: sticky; top: 20px; }
+  .vetrina img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--bordo); aspect-ratio: 16 / 10; object-fit: cover;
+                 box-shadow: 0 20px 60px -30px color-mix(in srgb, var(--accento) 70%, transparent); background: #05080c; }
+  .vetrina figcaption { font-family: var(--mono); font-size: 11.5px; color: var(--tenue); margin-top: 8px; }
+  .sottopagine { margin-top: 8px; padding-top: 22px; border-top: 1px solid var(--bordo); }
+  .tessere { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; margin-top: 6px; }
+  .tessera { display: flex; flex-direction: column; text-decoration: none; border-radius: 14px; overflow: hidden; border: 1px solid var(--bordo);
+             background: rgba(255,255,255,.025); transition: border-color .15s, transform .15s; }
+  .tessera:hover { border-color: var(--accento); transform: translateY(-2px); }
+  .tessera img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #05080c; }
+  .tessera > div { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .tessera b { font-size: 1.02rem; }
+  .tessera p { margin: 0; color: var(--tenue); font-size: .9rem; }
+  .tessera .vai { margin-top: auto; font-family: var(--mono); font-size: 12.5px; color: var(--accento); }
+  .grazie { margin: 14px 0 0; color: var(--tenue); font-size: .9rem; }
+  .grazie a { color: var(--accento); }
+  .prossimo { flex-direction: row; align-items: center; gap: 22px; min-height: 0; }
+  @media (max-width: 860px) { .corpo { grid-template-columns: 1fr; } .vetrina { position: static; order: -1; } }
 
   .valori { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px; }
   .valore { padding: 20px; border-radius: 14px; border: 1px solid var(--bordo); background: var(--carta); }
@@ -128,57 +157,113 @@
     <section id="progetti">
       <div class="etichetta">progetti</div>
       <h2>Su cosa stiamo lavorando</h2>
-      <div class="griglia">
+      <div class="elenco-progetti">
 
-        <article class="progetto labellula">
-          <div class="testa">
-            <img src="img/labellula.svg" alt="Logo di Labellula" width="56" height="56">
-            <div><h3>Labellula</h3><span class="stato">v0.3 · 0.4 in sviluppo</span></div>
-          </div>
-          <p class="motto">Cataloga archivi fotografici con l'AI, sul tuo computer.</p>
-          <p class="desc">Un modello che «guarda» le foto scrive accanto a ognuna una scheda leggibile: titolo, descrizione, testi visibili,
-            luogo e periodo con la fonte di ogni dato. Poi le cerchi per parole e per significato. Nessuna foto lascia il computer.</p>
-          <ul class="punti">
-            <li>schede in testo semplice, accanto alle foto, sempre tue</li>
-            <li>ricerca per parole e per significato, in 5 lingue</li>
-            <li>bozze di schede ICCD per musei e archivi</li>
-          </ul>
-          <div class="tag"><span>Python</span><span>Ollama</span><span>Qwen-VL</span><span>SigLIP</span><span>AGPL-3.0</span></div>
-          <div class="chi">a cura di <b>Dino</b> · nata per <a href="https://ctrlalt.museum/" target="_blank" rel="noopener">ctrlalt.museum</a></div>
-          <div class="link">
-            <a class="primario" href="https://github.com/dinobaldi/labellula" target="_blank" rel="noopener">GitHub ↗</a>
-            <a href="https://github.com/dinobaldi/labellula/releases" target="_blank" rel="noopener">Versioni</a>
+        <article class="progetto labellula" id="labellula">
+          <div class="corpo">
+            <div class="testo">
+              <div class="testa">
+                <img src="img/labellula.svg" alt="Logo di Labellula" width="56" height="56">
+                <div><h3>Labellula</h3><span class="stato">v0.3 · 0.4 in sviluppo</span></div>
+              </div>
+              <p class="motto">Il tuo archivio fotografico, finalmente ritrovabile.</p>
+              <div class="abstract">
+                <span class="abs-tit">abstract</span>
+                <p>Decine di migliaia di foto digitali, anni di cartelle con nomi improvvisati e nessuna descrizione: ritrovare
+                  un'immagine diventa impossibile. Labellula fa «guardare» ogni foto a un modello di intelligenza artificiale
+                  che gira sul proprio computer e scrive accanto all'immagine una scheda in testo semplice: titolo, descrizione,
+                  testi visibili, categoria, parole chiave. Luogo e periodo arrivano da GPS, EXIF e nomi delle cartelle,
+                  sempre con la fonte di ogni dato.</p>
+                <p>Quello che si può ricavare senza scheda video lo calcola il processore: date, luoghi, numero di persone,
+                  qualità e i soggetti riconosciuti (razze di cani, fiori, auto, computer d'epoca). Le schede si cercano per
+                  parole e per significato, si esportano in CSV e diventano bozze di schede ICCD per musei e archivi.
+                  Nessuna foto lascia il computer. È nata per catalogare l'archivio di
+                  <a href="https://ctrlalt.museum/" target="_blank" rel="noopener">ctrlalt.museum</a>, il museo dei computer di Pavia.</p>
+              </div>
+              <ul class="punti">
+                <li>schede leggibili accanto alle foto: restano tue anche senza Labellula</li>
+                <li>ricerca per parole e per significato, interfaccia in 5 lingue</li>
+                <li>gira con Ollama su una GPU di casa, o sul processore per la parte di base</li>
+              </ul>
+              <div class="tag"><span>Python</span><span>Ollama</span><span>Qwen-VL</span><span>SigLIP</span><span>SQLite FTS5</span><span>AGPL-3.0</span></div>
+              <div class="chi">a cura di <b>Dino</b></div>
+              <div class="link">
+                <a class="primario" href="https://github.com/dinobaldi/labellula" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://github.com/dinobaldi/labellula/releases" target="_blank" rel="noopener">Versioni</a>
+                <a href="https://github.com/dinobaldi/labellula/blob/main/docs/GUIDA.md" target="_blank" rel="noopener">Guida</a>
+              </div>
+            </div>
+            <figure class="vetrina">
+              <img src="img/labellula-app.jpg" alt="Schermata di Labellula: griglia di foto di computer d'epoca e scheda di una foto" loading="lazy">
+              <figcaption>La ricerca sull'archivio dimostrativo di ctrlalt.museum</figcaption>
+            </figure>
           </div>
         </article>
 
-        <article class="progetto nottola">
-          <div class="testa">
-            <img src="img/nottola.svg" alt="Logo di Nottola" width="56" height="56">
-            <div><h3>Nottola</h3><span class="stato">sperimentale</span></div>
+        <article class="progetto nottola" id="nottola">
+          <div class="corpo">
+            <div class="testo">
+              <div class="testa">
+                <img src="img/nottola.svg" alt="Logo di Nottola" width="56" height="56">
+                <div><h3>Nottola</h3><span class="stato">sperimentale</span></div>
+              </div>
+              <p class="motto">Astrofotografia con gli smart telescope: misurata, confrontata, raccontata.</p>
+              <div class="abstract">
+                <span class="abs-tit">abstract</span>
+                <p>Gli smart telescope hanno reso l'astrofotografia alla portata di tutti, ma cosa si ottiene davvero da un cielo
+                  di periferia? Nottola parte dai dati: ogni notte di riprese con un Seestar S50 viene elaborata in automatico con
+                  due catene diverse, StackingWizard + AstroWizard da una parte e Siril con GraXpert e calibrazione del colore sul
+                  catalogo Gaia dall'altra. Le coppie sono allineate sulle stelle e confrontate oggetto per oggetto, senza ritocchi.</p>
+                <p>Dalle stesse riprese si misura il cielo (Bortle 7, 18,5 mag/arcsec² senza Luna) e si ricavano i tempi di
+                  posa giusti per questo cielo. Gli approfondimenti mettono alla prova una scelta alla volta, come la montatura;
+                  una camera all-sky sorveglia il cielo giorno e notte. L'obiettivo: un progetto open source e didattico per chi
+                  comincia, dai ragazzi agli appassionati.</p>
+              </div>
+              <div class="tag"><span>Seestar S50</span><span>Siril</span><span>GraXpert</span><span>Python</span><span>INDI</span><span>Raspberry Pi</span></div>
+              <div class="chi">a cura di <b>Dino</b></div>
+              <div class="link">
+                <a class="primario" href="https://dinobaldi.github.io/nottola/" target="_blank" rel="noopener">Apri Nottola ↗</a>
+                <a href="https://github.com/dinobaldi/nottola" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+            <figure class="vetrina">
+              <img src="https://dinobaldi.github.io/nottola/img/IC1805_aw.jpg" alt="Nebulosa Cuore IC 1805 ripresa con il Seestar S50" loading="lazy">
+              <figcaption>IC 1805, la nebulosa Cuore, elaborata da AstroWizard</figcaption>
+            </figure>
           </div>
-          <p class="motto">Astrofotografia con gli smart telescope, misurata e raccontata.</p>
-          <p class="desc">Elaborazione automatica delle notti di osservazione, confronti tra programmi sulle stesse riprese,
-            misure del cielo dai dati e una camera all-sky sempre accesa. Il passo successivo: una guida didattica per chi comincia.</p>
-          <ul class="punti">
-            <li>AstroWizard contro Siril, oggetto per oggetto</li>
-            <li>studio di M 33: montatura altazimutale e polare</li>
-            <li>cielo all-sky: ultima immagine e timelapse</li>
-          </ul>
-          <div class="tag"><span>Seestar S50</span><span>Siril</span><span>Python</span><span>INDI</span><span>Raspberry Pi</span></div>
-          <div class="chi">a cura di <b>Dino</b></div>
-          <div class="link">
-            <a class="primario" href="https://dinobaldi.github.io/nottola/" target="_blank" rel="noopener">Confronto ↗</a>
-            <a href="https://dinobaldi.github.io/nottola/m33/" target="_blank" rel="noopener">M 33</a>
-            <a href="https://dinobaldi.github.io/nottola-allsky/" target="_blank" rel="noopener">All-sky</a>
-            <a href="https://github.com/dinobaldi/nottola" target="_blank" rel="noopener">GitHub</a>
+
+          <div class="sottopagine">
+            <span class="abs-tit">le pagine del progetto</span>
+            <div class="tessere">
+              <a class="tessera" href="https://dinobaldi.github.io/nottola/" target="_blank" rel="noopener">
+                <img src="https://dinobaldi.github.io/nottola/img/IC1848_aw.jpg" alt="" loading="lazy">
+                <div><b>AstroWizard contro Siril</b>
+                  <p>Stessi file, due elaborazioni automatiche, coppie allineate sulle stelle. Con il tempo d'integrazione
+                    di ogni stack e i tempi consigliati per un cielo Bortle 7.</p><span class="vai">confronto →</span></div>
+              </a>
+              <a class="tessera" href="https://dinobaldi.github.io/nottola/m33/#it" target="_blank" rel="noopener">
+                <img src="https://dinobaldi.github.io/nottola/m33/img/completo_si.jpg" alt="" loading="lazy">
+                <div><b>M 33: altazimutale o polare?</b>
+                  <p>La Galassia del Triangolo ripresa in due serate: Seestar in altazimutale e inclinato in polare su una testa
+                    fotografica. Qualità delle serate, stack a parità di sub e la somma di tutto.</p><span class="vai">approfondimento →</span></div>
+              </a>
+              <a class="tessera" href="https://dinobaldi.github.io/nottola-allsky/" target="_blank" rel="noopener">
+                <img src="https://dinobaldi.github.io/nottola-allsky/ultima.jpg" alt="" loading="lazy">
+                <div><b>Nottola all-sky</b>
+                  <p>Il cielo sopra la terrazza, sempre acceso: Raspberry Pi 4 con camera HQ e obiettivo fisheye, nuova immagine
+                    ogni 10 minuti e timelapse di ogni notte e ogni giorno.</p><span class="vai">cielo dal vivo →</span></div>
+              </a>
+            </div>
+            <p class="grazie">La camera all-sky si ispira a <a href="https://github.com/aaronwmorris/indi-allsky" target="_blank" rel="noopener">indi-allsky</a>
+              di Aaron Morris, il software libero che la fa funzionare.</p>
           </div>
         </article>
 
         <article class="progetto prossimo">
           <div class="simbolo">+_</div>
-          <h3 style="margin:0">Il prossimo progetto</h3>
-          <p class="desc">Lo spazio è pronto: il laboratorio è aperto a tutta la famiglia e qui arriveranno anche i progetti di Luca e Matteo.</p>
-          <div class="chi">stato: <b>in incubazione</b></div>
+          <div><h3 style="margin:0">Il prossimo progetto</h3>
+            <p class="desc">Lo spazio è pronto: il laboratorio è aperto a tutta la famiglia e qui arriveranno anche i progetti di Luca e Matteo.</p>
+            <div class="chi">stato: <b>in incubazione</b></div></div>
         </article>
 
       </div>
