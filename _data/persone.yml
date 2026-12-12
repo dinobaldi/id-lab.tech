@@ -1,7 +1,11 @@
-# Chi siamo: una riga per persona. «progetti» è il testo piccolo sotto il nome.
+# Chi siamo: una riga per persona. «progetti» è il testo piccolo sotto il nome,
+# «github» è il nome utente: il nome diventa un link al profilo.
 - nome: Dino
+  github: dinobaldi
   progetti: Labellula · Nottola
 - nome: Luca
+  github: Fulluke
   progetti: progetti in arrivo
 - nome: Matteo
+  github: Matteo-IDLab
   progetti: progetti in arrivo

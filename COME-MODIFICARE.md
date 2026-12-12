@@ -3,6 +3,12 @@
 Il sito si costruisce da solo: GitHub Pages legge i file di questo repository e, circa un minuto dopo ogni
 modifica, **https://id-lab.tech** è aggiornato. Non serve installare niente: basta il browser.
 
+## Primo accesso
+
+Arriva una mail da GitHub con l'invito al repository **dinobaldi/id-lab.tech**: premi «View invitation» e poi
+«Accept invitation» (oppure apri https://github.com/dinobaldi/id-lab.tech/invitations). Da quel momento puoi
+modificare i file direttamente dal sito di GitHub.
+
 ## Dove sta cosa
 
 | Cosa | File |

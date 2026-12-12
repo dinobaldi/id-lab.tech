@@ -111,7 +111,7 @@
       <h2>Un laboratorio di famiglia</h2>
       <div class="squadra">
 {%- for x in site.data.persone %}
-        <div class="persona"><span class="iniziale">{{ x.nome | slice: 0 }}</span><div><b>{{ x.nome }}</b><small>{{ x.progetti }}</small></div></div>
+        <div class="persona"><span class="iniziale">{{ x.nome | slice: 0 }}</span><div><b>{% if x.github %}<a href="https://github.com/{{ x.github }}" target="_blank" rel="noopener">{{ x.nome }}</a>{% else %}{{ x.nome }}{% endif %}</b><small>{{ x.progetti }}</small></div></div>
 {%- endfor %}
       </div>
     </section>
