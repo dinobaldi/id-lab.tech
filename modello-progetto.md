@@ -23,6 +23,7 @@ vetrina:                        # immagine grande a destra (facoltativa)
   immagine: img/mio-progetto.jpg
   testo_alternativo: Cosa si vede nell'immagine
   didascalia: Una riga sotto l'immagine
+  # video: https://…/video.mp4    # facoltativo: al posto dell'immagine un video (mp4), l'immagine fa da copertina
 # pagine:                       # tessere con le pagine del progetto (facoltative)
 #   - titolo: Prima pagina
 #     url: https://…

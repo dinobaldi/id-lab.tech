@@ -29,7 +29,7 @@
       <div class="etichetta">laboratorio di famiglia</div>
       <h1>Progetti fatti<br><span class="grad">per passione.</span></h1>
       <p class="sotto">ID Lab raccoglie il software e le sperimentazioni che sviluppiamo nel tempo libero, per curiosità e per imparare:
-        intelligenza artificiale in locale, fotografia, astronomia. Tutto libero e aperto, quando possibile.</p>
+        intelligenza artificiale in locale, fotografia, astronomia, stampa 3D. Tutto libero e aperto, quando possibile.</p>
       <div class="prompt"><b>$</b> ls ./progetti <span>→ {{ progetti | size }} attivi, altri in arrivo</span> <span class="cursore" aria-hidden="true"></span></div>
     </section>
 
@@ -63,7 +63,7 @@
             </div>
             {%- if p.vetrina %}
             <figure class="vetrina">
-              <img src="{{ p.vetrina.immagine }}" alt="{{ p.vetrina.testo_alternativo }}" loading="lazy">
+              {% if p.vetrina.video %}<video src="{{ p.vetrina.video }}" poster="{{ p.vetrina.immagine }}" controls muted playsinline preload="none" aria-label="{{ p.vetrina.testo_alternativo }}"></video>{% else %}<img src="{{ p.vetrina.immagine }}" alt="{{ p.vetrina.testo_alternativo }}" loading="lazy">{% endif %}
               {% if p.vetrina.didascalia %}<figcaption>{{ p.vetrina.didascalia }}</figcaption>{% endif %}
             </figure>
             {%- endif %}
@@ -90,7 +90,7 @@
         <article class="progetto prossimo">
           <div class="simbolo">+_</div>
           <div><h3 style="margin:0">Il prossimo progetto</h3>
-            <p class="desc">Lo spazio è pronto: il laboratorio è aperto a tutta la famiglia e qui arriveranno anche i progetti di Luca e Matteo.</p>
+            <p class="desc">Lo spazio è pronto: il laboratorio è aperto a tutta la famiglia e qui arriveranno anche i progetti di Luca e i prossimi di Matteo.</p>
             <div class="chi">stato: <b>in incubazione</b></div></div>
         </article>
       </div>

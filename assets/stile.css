@@ -84,7 +84,7 @@
   .abstract a { color: var(--accento); }
   .abs-tit { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--accento); margin-bottom: 6px; }
   .vetrina { margin: 0; position: sticky; top: 20px; }
-  .vetrina img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--bordo); aspect-ratio: 16 / 10; object-fit: cover;
+  .vetrina img, .vetrina video { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--bordo); aspect-ratio: 16 / 10; object-fit: cover;
                  box-shadow: 0 20px 60px -30px color-mix(in srgb, var(--accento) 70%, transparent); background: #05080c; }
   .vetrina figcaption { font-family: var(--mono); font-size: 11.5px; color: var(--tenue); margin-top: 8px; }
   .sottopagine { margin-top: 8px; padding-top: 22px; border-top: 1px solid var(--bordo); }
