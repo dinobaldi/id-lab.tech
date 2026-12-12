@@ -18,20 +18,20 @@ link:
   - testo: Seestar da N.I.N.A. (guida e script)
     url: https://github.com/dinobaldi/seestar-nina-remoto
 vetrina:
-  immagine: https://dinobaldi.github.io/nottola/img/IC1805_aw.jpg
+  immagine: https://dinobaldi.github.io/nottola/confronto/img/IC1805_aw.jpg
   testo_alternativo: Nebulosa Cuore IC 1805 ripresa con il Seestar S50
   didascalia: IC 1805, la nebulosa Cuore, elaborata da AstroWizard
 pagine:                         # le pagine del progetto, mostrate come tessere
-  - titolo: AstroWizard contro Siril
-    url: https://dinobaldi.github.io/nottola/
-    immagine: https://dinobaldi.github.io/nottola/img/NGC281_si.jpg
+  - titolo: StackingWizard e AstroWizard vs Siril
+    url: https://dinobaldi.github.io/nottola/confronto/
+    immagine: https://dinobaldi.github.io/nottola/confronto/img/NGC281_si.jpg
     testo: >-
       Stessi file, due elaborazioni automatiche, coppie allineate sulle stelle. Con il tempo d'integrazione
       di ogni stack e i tempi consigliati per un cielo Bortle 7.
     vai: confronto →
   - titolo: "M 33: altazimutale o polare?"
-    url: https://dinobaldi.github.io/nottola/m33/#it
-    immagine: https://dinobaldi.github.io/nottola/m33/img/completo_si.jpg
+    url: https://dinobaldi.github.io/nottola/confronto/m33/#it
+    immagine: https://dinobaldi.github.io/nottola/confronto/m33/img/completo_si.jpg
     testo: >-
       La Galassia del Triangolo ripresa in due serate: Seestar in altazimutale e inclinato in polare su una testa
       fotografica. Qualità delle serate, stack a parità di sub e la somma di tutto.
@@ -58,7 +58,7 @@ pagine:                         # le pagine del progetto, mostrate come tessere
       5 minuti con pose sommate, tempo raccolto e dati della ripresa. Di giorno la sezione sparisce.
     vai: stack dal vivo →
   - titolo: Le osservazioni, oggetto per oggetto
-    url: https://dinobaldi.github.io/nottola/
+    url: https://dinobaldi.github.io/nottola/#it-osservazioni
     immagine: img/nottola-m31.jpg
     testo: >-
       Ogni notte di N.I.N.A. finisce sotto il suo oggetto, nella sezione «Osservazioni». La prima, il 12/12/2026,
