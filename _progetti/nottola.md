@@ -7,7 +7,7 @@ logo: img/nottola.svg
 sfondo_logo: "#1b1640"          # sfondo dietro al logo (facoltativo)
 stato: sperimentale
 motto: "Astrofotografia con gli smart telescope: misurata, confrontata, raccontata."
-tag: [Seestar S50, Siril, GraXpert, Python, INDI, Raspberry Pi]
+tag: [Seestar S50, N.I.N.A., Siril, GraXpert, Python, INDI, Raspberry Pi]
 a_cura_di: Dino
 link:
   - testo: Apri Nottola ↗
@@ -15,6 +15,8 @@ link:
     principale: true
   - testo: GitHub
     url: https://github.com/dinobaldi/nottola
+  - testo: Seestar da N.I.N.A. (guida e script)
+    url: https://github.com/dinobaldi/seestar-nina-remoto
 vetrina:
   immagine: https://dinobaldi.github.io/nottola/img/IC1805_aw.jpg
   testo_alternativo: Nebulosa Cuore IC 1805 ripresa con il Seestar S50
@@ -41,9 +43,32 @@ pagine:                         # le pagine del progetto, mostrate come tessere
       Il cielo sopra la terrazza, sempre acceso: Raspberry Pi 4 con camera HQ e obiettivo fisheye, nuova immagine
       ogni 10 minuti e timelapse di ogni notte e ogni giorno.
     vai: cielo dal vivo →
+  - titolo: Il Seestar comandato da N.I.N.A.
+    url: https://github.com/dinobaldi/seestar-nina-remoto
+    immagine: img/nottola-nina.jpg
+    testo: >-
+      Guida e script per guidare il Seestar S50 da N.I.N.A. 3.2 su un vecchio portatile Windows, in remoto:
+      server Alpaca integrato, plate solving con ASTAP, autofocus ogni ora, dark e parcheggio a fine notte.
+    vai: guida su GitHub →
+  - titolo: Telescopio al lavoro, in diretta
+    url: https://dinobaldi.github.io/nottola-allsky/
+    immagine: img/nottola-live.jpg
+    testo: >-
+      Mentre il Seestar accumula fotoni, in cima alla pagina all-sky compare lo stack della notte, aggiornato ogni
+      5 minuti con pose sommate, tempo raccolto e dati della ripresa. Di giorno la sezione sparisce.
+    vai: stack dal vivo →
+  - titolo: Le osservazioni, oggetto per oggetto
+    url: https://dinobaldi.github.io/nottola/
+    immagine: img/nottola-m31.jpg
+    testo: >-
+      Ogni notte di N.I.N.A. finisce sotto il suo oggetto, nella sezione «Osservazioni». La prima, il 12/12/2026,
+      su M 31 e IC 434: tutta la notte su un solo bersaglio, tante pose da sommare.
+    vai: osservazioni →
 nota: >-
   La camera all-sky si ispira a [indi-allsky](https://github.com/aaronwmorris/indi-allsky)
-  di Aaron Morris, il software libero che la fa funzionare.
+  di Aaron Morris, il software libero che la fa funzionare. Il Seestar in remoto usa
+  [N.I.N.A.](https://nighttime-imaging.eu/) con i plugin Advanced API e Livestack e il solutore
+  [ASTAP](https://www.hnsky.org/astap.htm).
 ---
 Gli smart telescope hanno reso l'astrofotografia alla portata di tutti, ma cosa si ottiene davvero da un cielo
 di periferia? Nottola parte dai dati: ogni notte di riprese con un Seestar S50 viene elaborata in automatico con
@@ -52,5 +77,6 @@ catalogo Gaia dall'altra. Le coppie sono allineate sulle stelle e confrontate og
 
 Dalle stesse riprese si misura il cielo (Bortle 7, 18,5 mag/arcsec² senza Luna) e si ricavano i tempi di
 posa giusti per questo cielo. Gli approfondimenti mettono alla prova una scelta alla volta, come la montatura;
-una camera all-sky sorveglia il cielo giorno e notte. L'obiettivo: un progetto open source e didattico per chi
+una camera all-sky sorveglia il cielo giorno e notte. Da dicembre 2026 il Seestar lavora anche da solo tutta la
+notte, comandato in remoto da N.I.N.A., con lo stack pubblicato in diretta. L'obiettivo: un progetto open source e didattico per chi
 comincia, dai ragazzi agli appassionati.
