@@ -15,8 +15,8 @@ link:
     principale: true
   - testo: GitHub
     url: https://github.com/dinobaldi/nottola
-  - testo: Seestar da N.I.N.A. (guida e script)
-    url: https://github.com/dinobaldi/seestar-nina-remoto
+  - testo: Seestar S50 al comando di N.I.N.A.
+    url: https://dinobaldi.github.io/nottola/seestar-nina/#it
 vetrina:
   immagine: https://dinobaldi.github.io/nottola/confronto/img/IC1805_aw.jpg
   testo_alternativo: Nebulosa Cuore IC 1805 ripresa con il Seestar S50
@@ -43,13 +43,13 @@ pagine:                         # le pagine del progetto, mostrate come tessere
       Il cielo sopra la terrazza, sempre acceso: Raspberry Pi 4 con camera HQ e obiettivo fisheye, nuova immagine
       ogni 10 minuti e timelapse di ogni notte e ogni giorno.
     vai: cielo dal vivo →
-  - titolo: Il Seestar comandato da N.I.N.A.
-    url: https://github.com/dinobaldi/seestar-nina-remoto
+  - titolo: Seestar S50 al comando di N.I.N.A.
+    url: https://dinobaldi.github.io/nottola/seestar-nina/#it
     immagine: img/nottola-nina.jpg
     testo: >-
-      Guida e script per guidare il Seestar S50 da N.I.N.A. 3.2 su un vecchio portatile Windows, in remoto:
-      server Alpaca integrato, plate solving con ASTAP, autofocus ogni ora, dark e parcheggio a fine notte.
-    vai: guida su GitHub →
+      Guida completa per comandare il Seestar da N.I.N.A. su un vecchio portatile Windows, in remoto:
+      configurazione, script e trappole da evitare. E il confronto con l'app su IC 434 e M 31.
+    vai: approfondimento →
   - titolo: Telescopio al lavoro, in diretta
     url: https://dinobaldi.github.io/nottola-allsky/
     immagine: img/nottola-live.jpg
