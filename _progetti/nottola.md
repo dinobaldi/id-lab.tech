@@ -15,7 +15,7 @@ link:
     principale: true
   - testo: GitHub
     url: https://github.com/dinobaldi/nottola
-  - testo: Seestar S50 al comando di N.I.N.A.
+  - testo: Controllare il Seestar S50 con N.I.N.A.
     url: https://dinobaldi.github.io/nottola/seestar-nina/#it
 vetrina:
   immagine: https://dinobaldi.github.io/nottola/confronto/img/IC1805_aw.jpg
@@ -43,7 +43,7 @@ pagine:                         # le pagine del progetto, mostrate come tessere
       Il cielo sopra la terrazza, sempre acceso: Raspberry Pi 4 con camera HQ e obiettivo fisheye, nuova immagine
       ogni 10 minuti e timelapse di ogni notte e ogni giorno.
     vai: cielo dal vivo →
-  - titolo: Seestar S50 al comando di N.I.N.A.
+  - titolo: Controllare il Seestar S50 con N.I.N.A.
     url: https://dinobaldi.github.io/nottola/seestar-nina/#it
     immagine: img/nottola-nina.jpg
     testo: >-
