@@ -2,6 +2,7 @@
 # Questa pagina si costruisce da sola: i progetti sono in _progetti/, le persone in _data/persone.yml.
 # Per modificare i testi non serve toccare questo file (vedi COME-MODIFICARE.md).
 ---
+{%- assign articoli = site.articoli | where_exp: "a", "a.nascosto != true" | sort: "date" | reverse -%}
 {%- assign progetti = site.progetti | where_exp: "p", "p.nascosto != true" | sort: "ordine" -%}
 <!DOCTYPE html>
 <html lang="it">
@@ -21,7 +22,7 @@
 <div class="contenitore">
   <header class="barra">
     <a class="marchio" href="#"><img src="img/favicon.svg" alt="">ID<span class="punto">·</span>LAB</a>
-    <nav aria-label="Sezioni"><a href="#progetti">progetti</a><a href="#come">come lavoriamo</a><a href="#chi">chi siamo</a></nav>
+    <nav aria-label="Sezioni"><a href="#progetti">progetti</a><a href="#articoli">articoli</a><a href="#come">come lavoriamo</a><a href="#chi">chi siamo</a></nav>
   </header>
 
   <main>
@@ -93,6 +94,19 @@
             <p class="desc">Lo spazio è pronto: il laboratorio è aperto a tutta la famiglia e qui arriveranno anche i progetti di Luca e i prossimi di Matteo.</p>
             <div class="chi">stato: <b>in incubazione</b></div></div>
         </article>
+      </div>
+    </section>
+
+    <section id="articoli">
+      <div class="etichetta">articoli</div>
+      <h2>Raccontati con calma</h2>
+      <div class="tessere">
+{%- for a in articoli %}
+        <a class="tessera" style="--accento: {{ a.colore | default: '#5eead4' }};" href="{{ a.url }}">
+          <img src="{{ a.immagine }}" alt="" loading="lazy">
+          <div><b>{{ a.titolo }}</b><p>{{ a.sommario }}</p><span class="vai">leggi l'abstract →</span></div>
+        </a>
+{%- endfor %}
       </div>
     </section>
 

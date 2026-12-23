@@ -14,6 +14,7 @@ modificare i file direttamente dal sito di GitHub.
 | Cosa | File |
 |---|---|
 | un progetto (scheda, abstract, link, immagini) | `_progetti/<nome>.md` |
+| un articolo (abstract con la sua pagina e il link per leggerlo) | `_articoli/<nome>.md` |
 | le persone di «Chi siamo» | `_data/persone.yml` |
 | immagini e loghi | cartella `img/` |
 | il modello per un progetto nuovo | `modello-progetto.md` |

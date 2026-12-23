@@ -7,6 +7,10 @@ lang: it
 collections:
   progetti:
     output: false
+  # Gli articoli hanno ognuno la propria pagina: id-lab.tech/articoli/<nome-del-file>/
+  articoli:
+    output: true
+    permalink: /articoli/:name/
 
 exclude:
   - README.md

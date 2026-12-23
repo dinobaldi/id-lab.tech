@@ -22,6 +22,13 @@ vetrina:
   testo_alternativo: Nebulosa Cuore IC 1805 ripresa con il Seestar S50
   didascalia: IC 1805, la nebulosa Cuore, elaborata da AstroWizard
 pagine:                         # le pagine del progetto, mostrate come tessere
+  - titolo: "PacMan: dare tempo al tempo"
+    url: https://dinobaldi.github.io/nottola/pacman/#it
+    immagine: img/articolo-pacman.jpg
+    testo: >-
+      Quattro notti in un anno, 1.676 pose e 9 ore e 19 minuti di luce su NGC 281. Cosa si guadagna continuando ad
+      accumulare, misurato: e perché per raddoppiare la qualità serve il quadruplo del tempo.
+    vai: leggi →
   - titolo: StackingWizard e AstroWizard vs Siril
     url: https://dinobaldi.github.io/nottola/confronto/
     immagine: https://dinobaldi.github.io/nottola/confronto/img/NGC281_si.jpg

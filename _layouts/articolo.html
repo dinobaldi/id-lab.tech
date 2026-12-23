@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.titolo }} · ID Lab</title>
+<meta name="description" content="{{ page.sommario | escape }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ page.titolo | escape }}">
+<meta property="og:description" content="{{ page.sommario | escape }}">
+<meta property="og:url" content="https://id-lab.tech{{ page.url }}">
+<meta property="og:image" content="https://id-lab.tech{{ page.immagine }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1016">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="stylesheet" href="/assets/stile.css">
+</head>
+<body>
+<div class="contenitore">
+  <header class="barra">
+    <a class="marchio" href="/"><img src="/img/favicon.svg" alt="">ID<span class="punto">·</span>LAB</a>
+    <nav aria-label="Sezioni"><a href="/#progetti">progetti</a><a href="/#articoli">articoli</a></nav>
+  </header>
+  <main class="articolo" style="--accento: {{ page.colore | default: '#5eead4' }};">
+    <div class="etichetta">{{ page.etichetta | default: "articolo" }}</div>
+    <h1>{{ page.titolo }}</h1>
+    <p class="sotto">{{ page.sottotitolo }}</p>
+    <figure><img src="{{ page.immagine }}" alt="{{ page.testo_alternativo | escape }}">
+      {% if page.didascalia %}<figcaption>{{ page.didascalia }}</figcaption>{% endif %}</figure>
+    <div class="abstract"><span class="abs-tit">abstract</span>{{ content }}</div>
+    <div class="link"><a class="primario" href="{{ page.leggi }}">{{ page.pulsante | default: "Leggi l'articolo completo →" }}</a></div>
+    {% if page.a_cura_di %}<div class="chi">a cura di <b>{{ page.a_cura_di }}</b></div>{% endif %}
+  </main>
+  <footer>
+    <span>© {{ site.time | date: "%Y" }} ID Lab · fatto per passione</span>
+    <span><a href="/">tutti i progetti</a></span>
+  </footer>
+</div>
+</body>
+</html>
