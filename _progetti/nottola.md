@@ -22,6 +22,13 @@ vetrina:
   testo_alternativo: Nebulosa Cuore IC 1805 ripresa con il Seestar S50
   didascalia: IC 1805, la nebulosa Cuore, elaborata da AstroWizard
 pagine:                         # le pagine del progetto, mostrate come tessere
+  - titolo: "Tre pezzi da stampare per il Seestar S50"
+    url: https://dinobaldi.github.io/nottola/stampe3d/#it
+    immagine: img/articolo-stampe3d.jpg
+    testo: >-
+      Un paraluce per filtri da 2 pollici che si sfila da solo, un mirino con attacchi e un leggio polare generato
+      alla tua latitudine. File gratuiti, prima versione non ancora stampata.
+    vai: leggi →
   - titolo: "PacMan: dare tempo al tempo"
     url: https://dinobaldi.github.io/nottola/pacman/#it
     immagine: img/articolo-pacman.jpg
