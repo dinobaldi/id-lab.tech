@@ -7,7 +7,7 @@ date: 2026-12-23
 sommario: "Albero di famiglia, volti riconosciuti e parentele nelle schede: tutto sul proprio computer, anche senza scheda video."
 immagine: /img/articolo-albero.jpg
 testo_alternativo: Un albero genealogico inventato, sette persone su tre generazioni
-didascalia: Una famiglia inventata per l'esempio
+didascalia: "Una famiglia inventata, con volti generati da thispersondoesnotexist.com"
 leggi: https://labellula.it/articoli/chi-e-in-questa-foto/#it
 a_cura_di: Dino
 ---
