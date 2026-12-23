@@ -12,6 +12,13 @@ collections:
     output: true
     permalink: /articoli/:name/
 
+defaults:
+  - scope:
+      path: ""
+      type: articoli
+    values:
+      layout: articolo
+
 exclude:
   - README.md
   - COME-MODIFICARE.md
