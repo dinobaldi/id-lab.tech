@@ -31,7 +31,7 @@ pagine:                         # le pagine del progetto, mostrate come tessere
     vai: leggi →
   - titolo: StackingWizard e AstroWizard vs Siril
     url: https://dinobaldi.github.io/nottola/confronto/
-    immagine: https://dinobaldi.github.io/nottola/confronto/img/NGC281_si.jpg
+    immagine: https://dinobaldi.github.io/nottola/confronto/img/IC434_si.jpg
     testo: >-
       Stessi file, due elaborazioni automatiche, coppie allineate sulle stelle. Con il tempo d'integrazione
       di ogni stack e i tempi consigliati per un cielo Bortle 7.
