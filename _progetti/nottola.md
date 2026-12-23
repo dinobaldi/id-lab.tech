@@ -22,6 +22,13 @@ vetrina:
   testo_alternativo: Nebulosa Cuore IC 1805 ripresa con il Seestar S50
   didascalia: IC 1805, la nebulosa Cuore, elaborata da AstroWizard
 pagine:                         # le pagine del progetto, mostrate come tessere
+  - titolo: "Nelle foto c'è di più"
+    url: https://dinobaldi.github.io/nottola/dipiu/#it
+    immagine: img/articolo-dipiu.jpg
+    testo: >-
+      Satelliti, stadi di razzo e asteroidi passati per caso davanti al telescopio: 67 strisce riconosciute in
+      14.828 pose, con la storia di chi le ha lasciate.
+    vai: leggi →
   - titolo: "Tre pezzi da stampare per il Seestar S50"
     url: https://dinobaldi.github.io/nottola/stampe3d/#it
     immagine: img/articolo-stampe3d.jpg
