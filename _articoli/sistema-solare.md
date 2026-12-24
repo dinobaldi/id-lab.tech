@@ -4,7 +4,7 @@ sottotitolo: Luna, Sole e pianeti con uno smart telescope, in tre racconti
 etichetta: "sezione · Nottola"
 tema: astrofotografia
 colore: "#a78bfa"
-date: 2026-12-25 12:00:00 +0100
+date: 2026-12-25 00:30:00 +0100
 sommario: "Luna, Sole e pianeti con il Seestar S50: cosa riesce benissimo, cosa così così e quando conviene cambiare strumento."
 immagine: /img/articolo-sistemasolare.jpg
 testo_alternativo: La Luna piena, il Sole durante l'eclissi parziale e Giove con due lune, ripresi con il Seestar S50
