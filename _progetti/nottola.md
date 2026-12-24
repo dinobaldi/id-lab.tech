@@ -21,7 +21,7 @@ approfondisci:                  # riquadro in evidenza in fondo alla scheda (fac
   titolo: Appassionato di astronomia?
   testo: >-
     Sul sito di Nottola trovi tutto in 5 lingue: la galleria, il confronto su 29 oggetti, le misure del cielo, gli
-    approfondimenti, le osservazioni e il telescopio in diretta.
+    approfondimenti, il sistema solare, le osservazioni e il telescopio in diretta.
   testo_link: Approfondisci su Nottola
   url: https://dinobaldi.github.io/nottola/
 vetrina:
@@ -57,6 +57,20 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
     link:
       - testo: "Nelle foto c'è di più"
         url: https://dinobaldi.github.io/nottola/dipiu/#it
+  - titolo: Sistema solare
+    sottotitolo: Luna, Sole e pianeti
+    testo: >-
+      Cosa riesce benissimo con uno smart telescope, cosa così così e quando conviene cambiare strumento: i siti
+      Apollo sulla Luna piena, una macchia solare più grande della Terra e diciannove pixel di Giove.
+    link:
+      - testo: Il nostro sistema solare
+        url: https://dinobaldi.github.io/nottola/sistemasolare/#it
+      - testo: Dove sono atterrati
+        url: https://dinobaldi.github.io/nottola/sistemasolare/luna/#it
+      - testo: Una macchia più grande della Terra
+        url: https://dinobaldi.github.io/nottola/sistemasolare/sole/#it
+      - testo: Diciannove pixel di Giove
+        url: https://dinobaldi.github.io/nottola/sistemasolare/pianeti/#it
   - titolo: Costruire
     sottotitolo: hardware e stampa 3D
     testo: >-
@@ -90,5 +104,5 @@ catalogo Gaia dall'altra. Le coppie sono allineate sulle stelle e confrontate og
 
 Dalle stesse riprese si misura il cielo (Bortle 7, 18,5 mag/arcsec² senza Luna) e si ricavano i tempi di
 posa giusti per questo cielo. Le sezioni qui sotto seguono il percorso di una foto: riprendere, elaborare,
-scoprire cosa c'è nei dati, costruire i pezzi che servono e guardare il cielo in diretta. L'obiettivo: un
+scoprire cosa c'è nei dati, osservare Luna, Sole e pianeti, costruire i pezzi che servono e guardare il cielo in diretta. L'obiettivo: un
 progetto open source e didattico per chi comincia, dai ragazzi agli appassionati.
