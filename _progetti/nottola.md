@@ -33,8 +33,8 @@ pagine:                         # le pagine del progetto, mostrate come tessere
     url: https://dinobaldi.github.io/nottola/stampe3d/#it
     immagine: img/articolo-stampe3d.jpg
     testo: >-
-      Un paraluce per filtri da 2 pollici che si sfila da solo, un mirino con attacchi e un leggio polare generato
-      alla tua latitudine. File gratuiti, prima versione non ancora stampata.
+      Paraluce per filtri da 2 pollici e mirino con attacchi, stampati e provati; tappi antipolvere e leggio polare
+      alla tua latitudine ancora da provare. File gratuiti.
     vai: leggi →
   - titolo: "PacMan: dare tempo al tempo"
     url: https://dinobaldi.github.io/nottola/pacman/#it
