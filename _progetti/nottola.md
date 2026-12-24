@@ -17,6 +17,13 @@ link:
     url: https://dinobaldi.github.io/nottola/galleria/#it
   - testo: GitHub
     url: https://github.com/dinobaldi/nottola
+approfondisci:                  # riquadro in evidenza in fondo alla scheda (facoltativo)
+  titolo: Appassionato di astronomia?
+  testo: >-
+    Sul sito di Nottola trovi tutto in 5 lingue: la galleria, il confronto su 29 oggetti, le misure del cielo, gli
+    approfondimenti, le osservazioni e il telescopio in diretta.
+  testo_link: Approfondisci su Nottola
+  url: https://dinobaldi.github.io/nottola/
 vetrina:
   immagine: img/nottola-rosetta.jpg
   testo_alternativo: La nebulosa Rosetta NGC 2244 ripresa con il Seestar S50

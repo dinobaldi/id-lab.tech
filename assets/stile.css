@@ -181,3 +181,25 @@
   .tema h3 small { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--tenue); margin-left: 8px; }
   .tema-testo { margin: 0 0 12px; color: var(--tenue); font-size: .95rem; max-width: 760px; }
   .tema .tessere { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); }
+
+  /* riquadro «approfondisci» in fondo a una scheda */
+  .approfondisci { display: flex; align-items: center; justify-content: space-between; gap: 14px 28px; flex-wrap: wrap; margin-top: 22px;
+                   padding: 18px 22px; border-radius: 14px; text-decoration: none; color: var(--testo);
+                   border: 1px solid color-mix(in srgb, var(--accento) 55%, transparent);
+                   background: linear-gradient(90deg, color-mix(in srgb, var(--accento) 16%, transparent), color-mix(in srgb, var(--accento) 4%, transparent));
+                   transition: border-color .15s, transform .15s; }
+  .approfondisci:hover { border-color: var(--accento); transform: translateY(-2px); }
+  .approfondisci > span:first-child { flex: 1 1 380px; color: #c3ccd6; font-size: .97rem; }
+  .approfondisci b { display: block; color: var(--testo); font-size: 1.1rem; margin-bottom: 2px; }
+  .vai-forte { font-family: var(--mono); font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 10px; white-space: nowrap;
+               background: var(--accento); color: #0b1016; text-align: center; }
+  .vai-forte small { display: block; font-weight: 400; font-size: 11px; opacity: .75; }
+  @media (max-width: 560px) { .vai-forte { white-space: normal; width: 100%; } }
+
+  /* scorciatoie ai siti dei progetti, in cima alla pagina */
+  .scorciatoie { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 18px; }
+  .scorciatoie a { font-family: var(--mono); font-size: 14px; text-decoration: none; color: var(--accento); padding: 9px 14px; border-radius: 10px;
+                   border: 1px solid color-mix(in srgb, var(--accento) 50%, transparent); background: color-mix(in srgb, var(--accento) 10%, transparent); }
+  .scorciatoie a:hover { border-color: var(--accento); }
+  .scorciatoie small { color: var(--testo); margin-right: 10px; font-size: 12.5px; font-weight: 600; }
+  @media (max-width: 560px) { .scorciatoie a { font-size: 12.5px; padding: 8px 12px; } .scorciatoie small { margin-right: 8px; } }

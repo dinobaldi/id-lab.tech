@@ -19,6 +19,11 @@ link:                           # pulsanti in fondo alla scheda
     principale: true            # il pulsante colorato (uno solo)
   - testo: Demo
     url: https://esempio.it
+# approfondisci:                # riquadro in evidenza in fondo alla scheda, e scorciatoia in cima alla pagina
+#   titolo: Vuoi saperne di più?
+#   testo: Una frase su cosa si trova sul sito del progetto.
+#   testo_link: Vai sul sito
+#   url: https://…
 vetrina:                        # immagine grande a destra (facoltativa)
   immagine: img/mio-progetto.jpg
   testo_alternativo: Cosa si vede nell'immagine

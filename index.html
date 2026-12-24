@@ -31,6 +31,11 @@
       <h1>Progetti fatti<br><span class="grad">per passione.</span></h1>
       <p class="sotto">ID Lab raccoglie il software e le sperimentazioni che sviluppiamo nel tempo libero, per curiosità e per imparare:
         intelligenza artificiale in locale, fotografia, astronomia, stampa 3D. Tutto libero e aperto, quando possibile.</p>
+      <div class="scorciatoie">
+{%- for p in progetti %}{% if p.approfondisci %}
+        <a href="{{ p.approfondisci.url }}" target="_blank" rel="noopener" style="--accento: {{ p.colore | default: '#5eead4' }};"><small>{{ p.nome }}</small>{{ p.approfondisci.url | remove: "https://" | remove: "http://" | remove_last: "/" }} ↗</a>
+{%- endif %}{% endfor %}
+      </div>
       <div class="prompt"><b>$</b> ls ./progetti <span>→ {{ progetti | size }} attivi, altri in arrivo</span> <span class="cursore" aria-hidden="true"></span></div>
     </section>
 
@@ -69,6 +74,12 @@
             </figure>
             {%- endif %}
           </div>
+          {%- if p.approfondisci %}
+          <a class="approfondisci" href="{{ p.approfondisci.url }}" target="_blank" rel="noopener">
+            <span><b>{{ p.approfondisci.titolo }}</b> {{ p.approfondisci.testo }}</span>
+            <span class="vai-forte">{{ p.approfondisci.testo_link | default: "Approfondisci" }} ↗<small>{{ p.approfondisci.url | remove: "https://" | remove: "http://" | remove_last: "/" }}</small></span>
+          </a>
+          {%- endif %}
           {%- if p.sezioni or p.pagine or p.nota %}
           <div class="sottopagine">
             {%- if p.sezioni %}

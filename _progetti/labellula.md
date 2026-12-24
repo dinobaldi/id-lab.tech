@@ -23,6 +23,13 @@ link:
     url: https://github.com/dinobaldi/labellula/releases
   - testo: Guida
     url: https://github.com/dinobaldi/labellula/blob/main/docs/GUIDA.md
+approfondisci:                  # riquadro in evidenza in fondo alla scheda (facoltativo)
+  titolo: Vuoi saperne di più?
+  testo: >-
+    Su labellula.it trovi come funziona, dalla foto alla scheda, cosa può fare per famiglie e musei, gli articoli
+    e il programma da scaricare gratis.
+  testo_link: Vai su labellula.it
+  url: https://labellula.it/
 vetrina:
   immagine: img/labellula-app.jpg
   testo_alternativo: "Schermata di Labellula: griglia di foto di computer d'epoca e scheda di una foto"
