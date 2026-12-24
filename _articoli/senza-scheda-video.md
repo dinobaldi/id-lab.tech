@@ -2,6 +2,7 @@
 titolo: Senza scheda video
 sottotitolo: Cosa capisce delle tue foto un computer normale
 etichetta: "articolo · Labellula"
+tema: archivio
 colore: "#5eead4"
 date: 2026-12-23
 sommario: "Data, luogo, occasione, soggetti e numero di persone: cosa scrive Labellula con il solo processore, quanto ci mette e dove sbaglia."

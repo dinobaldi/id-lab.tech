@@ -2,9 +2,10 @@
 titolo: "Nelle foto c'è di più"
 sottotitolo: Satelliti, razzi e asteroidi passati per caso davanti al telescopio
 etichetta: "articolo · Nottola"
+tema: astrofotografia
 colore: "#a78bfa"
 date: 2026-12-24 12:30:00 +0100
-sommario: "Quasi quindicimila pose riguardate da un programma: 67 strisce con un nome, dai satelliti sovietici agli stadi di razzo, più due asteroidi."
+sommario: "Quasi quindicimila pose riguardate da un programma: 67 strisce lasciate da 55 oggetti, dai satelliti sovietici agli stadi di razzo, più due asteroidi."
 immagine: /img/articolo-dipiu.jpg
 testo_alternativo: La striscia del satellite Cosmos 1091 davanti alla galassia di Andromeda
 didascalia: "Cosmos 1091, lanciato nel 1979, davanti ad Andromeda: una posa da 10 secondi, Seestar S50"

@@ -13,78 +13,63 @@ link:
   - testo: Apri Nottola ↗
     url: https://dinobaldi.github.io/nottola/
     principale: true
+  - testo: Galleria
+    url: https://dinobaldi.github.io/nottola/galleria/#it
   - testo: GitHub
     url: https://github.com/dinobaldi/nottola
-  - testo: Controllare il Seestar S50 con N.I.N.A.
-    url: https://dinobaldi.github.io/nottola/seestar-nina/#it
 vetrina:
-  immagine: https://dinobaldi.github.io/nottola/confronto/img/IC1805_aw.jpg
-  testo_alternativo: Nebulosa Cuore IC 1805 ripresa con il Seestar S50
-  didascalia: IC 1805, la nebulosa Cuore, elaborata da AstroWizard
-pagine:                         # le pagine del progetto, mostrate come tessere
-  - titolo: "Nelle foto c'è di più"
-    url: https://dinobaldi.github.io/nottola/dipiu/#it
-    immagine: img/articolo-dipiu.jpg
+  immagine: img/nottola-rosetta.jpg
+  testo_alternativo: La nebulosa Rosetta NGC 2244 ripresa con il Seestar S50
+  didascalia: "NGC 2244, la nebulosa Rosetta: 1 h 58 min di stack, Seestar S50"
+sezioni:                        # una riga per sezione: titolo, di cosa parla, una frase e i link
+  - titolo: Riprendere
+    sottotitolo: dal telescopio alle pose
     testo: >-
-      Satelliti, stadi di razzo e asteroidi passati per caso davanti al telescopio: 67 strisce riconosciute in
-      14.828 pose, con la storia di chi le ha lasciate.
-    vai: leggi →
-  - titolo: "Tre pezzi da stampare per il Seestar S50"
-    url: https://dinobaldi.github.io/nottola/stampe3d/#it
-    immagine: img/articolo-stampe3d.jpg
+      Come si porta a casa una notte di pose: il Seestar comandato in remoto, la scelta della montatura e quanto
+      tempo serve davvero su un oggetto.
+    link:
+      - testo: Controllare il Seestar S50 con N.I.N.A.
+        url: https://dinobaldi.github.io/nottola/seestar-nina/#it
+      - testo: "M 33: altazimutale o polare?"
+        url: https://dinobaldi.github.io/nottola/confronto/m33/#it
+      - testo: "PacMan: dare tempo al tempo"
+        url: https://dinobaldi.github.io/nottola/pacman/#it
+  - titolo: Elaborare
+    sottotitolo: dalle pose alla foto
     testo: >-
-      Paraluce per filtri da 2 pollici e mirino con attacchi, stampati e provati; tappi antipolvere e leggio polare
-      alla tua latitudine ancora da provare. File gratuiti.
-    vai: leggi →
-  - titolo: "PacMan: dare tempo al tempo"
-    url: https://dinobaldi.github.io/nottola/pacman/#it
-    immagine: img/articolo-pacman.jpg
+      Gli stessi file elaborati in automatico da due catene diverse e confrontati coppia per coppia, allineati
+      sulle stelle e senza ritocchi: ora su 29 oggetti.
+    link:
+      - testo: StackingWizard e AstroWizard vs Siril
+        url: https://dinobaldi.github.io/nottola/confronto/#it
+  - titolo: Scoprire
+    sottotitolo: cosa si nasconde nei dati
     testo: >-
-      Quattro notti in un anno, 1.676 pose e 9 ore e 19 minuti di luce su NGC 281. Cosa si guadagna continuando ad
-      accumulare, misurato: e perché per raddoppiare la qualità serve il quadruplo del tempo.
-    vai: leggi →
-  - titolo: StackingWizard e AstroWizard vs Siril
-    url: https://dinobaldi.github.io/nottola/confronto/
-    immagine: https://dinobaldi.github.io/nottola/confronto/img/IC434_si.jpg
+      Satelliti, stadi di razzo e asteroidi passati per caso davanti al telescopio: 67 strisce lasciate da 55
+      oggetti, in 14.828 pose.
+    link:
+      - testo: "Nelle foto c'è di più"
+        url: https://dinobaldi.github.io/nottola/dipiu/#it
+  - titolo: Costruire
+    sottotitolo: hardware e stampa 3D
     testo: >-
-      Stessi file, due elaborazioni automatiche, coppie allineate sulle stelle. Con il tempo d'integrazione
-      di ogni stack e i tempi consigliati per un cielo Bortle 7.
-    vai: confronto →
-  - titolo: "M 33: altazimutale o polare?"
-    url: https://dinobaldi.github.io/nottola/confronto/m33/#it
-    immagine: https://dinobaldi.github.io/nottola/confronto/m33/img/completo_si.jpg
+      Pezzi stampati e provati sul Seestar, e una camera all-sky fatta con un Raspberry Pi 4, una camera HQ e un
+      obiettivo fisheye.
+    link:
+      - testo: Tre pezzi da stampare per il Seestar S50
+        url: https://dinobaldi.github.io/nottola/stampe3d/#it
+      - testo: Nottola all-sky con Raspberry Pi
+        url: https://dinobaldi.github.io/nottola-allsky/
+  - titolo: In diretta
+    sottotitolo: il cielo e il telescopio, adesso
     testo: >-
-      La Galassia del Triangolo ripresa in due serate: Seestar in altazimutale e inclinato in polare su una testa
-      fotografica. Qualità delle serate, stack a parità di sub e la somma di tutto.
-    vai: approfondimento →
-  - titolo: Nottola all-sky
-    url: https://dinobaldi.github.io/nottola-allsky/
-    immagine: https://dinobaldi.github.io/nottola-allsky/ultima.jpg
-    testo: >-
-      Il cielo sopra la terrazza, sempre acceso: Raspberry Pi 4 con camera HQ e obiettivo fisheye, nuova immagine
-      ogni 10 minuti e timelapse di ogni notte e ogni giorno.
-    vai: cielo dal vivo →
-  - titolo: Controllare il Seestar S50 con N.I.N.A.
-    url: https://dinobaldi.github.io/nottola/seestar-nina/#it
-    immagine: img/nottola-nina.jpg
-    testo: >-
-      Guida completa per comandare il Seestar da N.I.N.A. su un vecchio portatile Windows, in remoto:
-      configurazione, script e trappole da evitare. E il confronto con l'app su IC 434 e M 31.
-    vai: approfondimento →
-  - titolo: Telescopio al lavoro, in diretta
-    url: https://dinobaldi.github.io/nottola-allsky/
-    immagine: img/nottola-live.jpg
-    testo: >-
-      Mentre il Seestar accumula fotoni, in cima alla pagina all-sky compare lo stack della notte, aggiornato ogni
-      5 minuti con pose sommate, tempo raccolto e dati della ripresa. Di giorno la sezione sparisce.
-    vai: stack dal vivo →
-  - titolo: Le osservazioni, oggetto per oggetto
-    url: https://dinobaldi.github.io/nottola/#it-osservazioni
-    immagine: img/nottola-m31.jpg
-    testo: >-
-      Ogni notte di N.I.N.A. finisce sotto il suo oggetto, nella sezione «Osservazioni». La prima, il 12/12/2026,
-      su M 31 e IC 434: tutta la notte su un solo bersaglio, tante pose da sommare.
-    vai: osservazioni →
+      Il cielo ripreso ogni 10 minuti e, quando il telescopio lavora, lo stack della notte aggiornato ogni 5
+      minuti. Ogni sessione finisce poi tra le osservazioni del suo oggetto.
+    link:
+      - testo: All-sky e stack dal vivo
+        url: https://dinobaldi.github.io/nottola-allsky/
+      - testo: Osservazioni
+        url: https://dinobaldi.github.io/nottola/#it-osservazioni
 nota: >-
   La camera all-sky si ispira a [indi-allsky](https://github.com/aaronwmorris/indi-allsky)
   di Aaron Morris, il software libero che la fa funzionare. Il Seestar in remoto usa
@@ -97,7 +82,6 @@ due catene diverse, StackingWizard + AstroWizard da una parte e Siril con GraXpe
 catalogo Gaia dall'altra. Le coppie sono allineate sulle stelle e confrontate oggetto per oggetto, senza ritocchi.
 
 Dalle stesse riprese si misura il cielo (Bortle 7, 18,5 mag/arcsec² senza Luna) e si ricavano i tempi di
-posa giusti per questo cielo. Gli approfondimenti mettono alla prova una scelta alla volta, come la montatura;
-una camera all-sky sorveglia il cielo giorno e notte. Da dicembre 2026 il Seestar lavora anche da solo tutta la
-notte, comandato in remoto da N.I.N.A., con lo stack pubblicato in diretta. L'obiettivo: un progetto open source e didattico per chi
-comincia, dai ragazzi agli appassionati.
+posa giusti per questo cielo. Le sezioni qui sotto seguono il percorso di una foto: riprendere, elaborare,
+scoprire cosa c'è nei dati, costruire i pezzi che servono e guardare il cielo in diretta. L'obiettivo: un
+progetto open source e didattico per chi comincia, dai ragazzi agli appassionati.

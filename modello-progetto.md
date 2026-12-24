@@ -24,6 +24,15 @@ vetrina:                        # immagine grande a destra (facoltativa)
   testo_alternativo: Cosa si vede nell'immagine
   didascalia: Una riga sotto l'immagine
   # video: https://…/video.mp4    # facoltativo: al posto dell'immagine un video (mp4), l'immagine fa da copertina
+# sezioni:                      # in alternativa alle tessere: una riga per sezione, con una frase e i link
+#   - titolo: Riprendere
+#     sottotitolo: dal telescopio alle pose
+#     testo: Una frase che spiega cosa c'è in questa sezione.
+#     link:
+#       - testo: Prima pagina
+#         url: https://…
+#       - testo: Seconda pagina
+#         url: https://…
 # pagine:                       # tessere con le pagine del progetto (facoltative)
 #   - titolo: Prima pagina
 #     url: https://…

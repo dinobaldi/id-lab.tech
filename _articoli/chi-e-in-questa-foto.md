@@ -2,6 +2,7 @@
 titolo: Chi è in questa foto?
 sottotitolo: "L'albero genealogico di Labellula: un nome detto una volta, ritrovato in tutto l'archivio"
 etichetta: "articolo · Labellula"
+tema: archivio
 colore: "#5eead4"
 date: 2026-12-23
 sommario: "Albero di famiglia, volti riconosciuti e parentele nelle schede: tutto sul proprio computer, anche senza scheda video."

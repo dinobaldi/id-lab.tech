@@ -22,7 +22,7 @@
 <div class="contenitore">
   <header class="barra">
     <a class="marchio" href="#"><img src="img/favicon.svg" alt="">ID<span class="punto">·</span>LAB</a>
-    <nav aria-label="Sezioni"><a href="#progetti">progetti</a><a href="#articoli">articoli</a><a href="#come">come lavoriamo</a><a href="#chi">chi siamo</a></nav>
+    <nav aria-label="Sezioni"><a href="#progetti">progetti</a><a href="#galleria">galleria</a><a href="#articoli">articoli</a><a href="#come">come lavoriamo</a><a href="#chi">chi siamo</a></nav>
   </header>
 
   <main>
@@ -69,8 +69,20 @@
             </figure>
             {%- endif %}
           </div>
-          {%- if p.pagine or p.nota %}
+          {%- if p.sezioni or p.pagine or p.nota %}
           <div class="sottopagine">
+            {%- if p.sezioni %}
+            <span class="abs-tit">le sezioni del progetto</span>
+            <div class="sezioni">
+              {%- for z in p.sezioni %}
+              <div class="sezione">
+                <div class="sez-tit"><b>{{ z.titolo }}</b>{% if z.sottotitolo %}<small>{{ z.sottotitolo }}</small>{% endif %}</div>
+                <p>{{ z.testo }}</p>
+                <div class="sez-link">{% for l in z.link %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.testo }} →</a>{% endfor %}</div>
+              </div>
+              {%- endfor %}
+            </div>
+            {%- endif %}
             {%- if p.pagine %}
             <span class="abs-tit">le pagine del progetto</span>
             <div class="tessere">
@@ -86,6 +98,26 @@
           </div>
           {%- endif %}
         </article>
+        {%- assign g = site.data.galleria %}
+        {%- if g and g.dopo_il_progetto == p.nome %}
+        <section class="galleria" id="galleria" aria-labelledby="galleria-tit">
+          <div class="gal-testa">
+            <div><div class="etichetta">{{ g.etichetta | default: "galleria" }}</div>
+              <h3 id="galleria-tit">{{ g.titolo }}</h3>
+              <p>{{ g.testo }}</p></div>
+            {% if g.link %}<div class="link"><a class="primario" href="{{ g.link.url }}" target="_blank" rel="noopener">{{ g.link.testo }}</a></div>{% endif %}
+          </div>
+          <div class="striscia">
+            {%- for f in g.foto %}
+            <a class="foto-gal" href="{{ f.url | default: g.link.url }}" target="_blank" rel="noopener">
+              <img src="{{ f.immagine }}" alt="{{ f.oggetto }}, {{ f.nome }}" loading="lazy">
+              <span><b>{{ f.oggetto }}</b> {{ f.nome }}<small>{{ f.stack }} di stack</small></span>
+            </a>
+            {%- endfor %}
+          </div>
+          {% if g.firma %}<div class="gal-firma">{{ g.firma }}</div>{% endif %}
+        </section>
+        {%- endif %}
 {%- endfor %}
 
         <article class="progetto prossimo">
@@ -100,14 +132,43 @@
     <section id="articoli">
       <div class="etichetta">articoli</div>
       <h2>Raccontati con calma</h2>
-      <div class="tessere">
-{%- for a in articoli %}
-        <a class="tessera" style="--accento: {{ a.colore | default: '#5eead4' }};" href="{{ a.url }}">
-          <img src="{{ a.immagine }}" alt="" loading="lazy">
-          <div><b>{{ a.titolo }}</b><p>{{ a.sommario }}</p><span class="vai">leggi l'abstract →</span></div>
-        </a>
+      {%- assign temi_noti = "" %}
+      {%- for t in site.data.temi %}
+      {%- assign temi_noti = temi_noti | append: "|" | append: t.tema %}
+      {%- assign del_tema = articoli | where: "tema", t.tema %}
+      {%- if del_tema.size > 0 %}
+      <div class="tema" id="articoli-{{ t.tema }}">
+        <h3>{{ t.titolo }}{% if t.progetto %} <small>{{ t.progetto }}</small>{% endif %}</h3>
+        {% if t.testo %}<p class="tema-testo">{{ t.testo }}</p>{% endif %}
+        <div class="tessere">
+{%- for a in del_tema %}
+          <a class="tessera" style="--accento: {{ a.colore | default: '#5eead4' }};" href="{{ a.url }}">
+            <img src="{{ a.immagine }}" alt="" loading="lazy">
+            <div><b>{{ a.titolo }}</b><p>{{ a.sommario }}</p><span class="vai">leggi l'abstract →</span></div>
+          </a>
 {%- endfor %}
+        </div>
       </div>
+      {%- endif %}
+      {%- endfor %}
+      {%- assign temi_noti = temi_noti | append: "|" %}
+      {%- capture altri %}{% for a in articoli %}{% assign chiave = "|" | append: a.tema | append: "|" %}{% unless a.tema and temi_noti contains chiave %}x{% endunless %}{% endfor %}{% endcapture %}
+      {%- if altri != "" %}
+      <div class="tema" id="articoli-altri">
+        <h3>Altri articoli</h3>
+        <div class="tessere">
+{%- for a in articoli %}
+{%- assign chiave = "|" | append: a.tema | append: "|" %}
+{%- unless a.tema and temi_noti contains chiave %}
+          <a class="tessera" style="--accento: {{ a.colore | default: '#5eead4' }};" href="{{ a.url }}">
+            <img src="{{ a.immagine }}" alt="" loading="lazy">
+            <div><b>{{ a.titolo }}</b><p>{{ a.sommario }}</p><span class="vai">leggi l'abstract →</span></div>
+          </a>
+{%- endunless %}
+{%- endfor %}
+        </div>
+      </div>
+      {%- endif %}
     </section>
 
     <section id="come">

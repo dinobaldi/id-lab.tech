@@ -1,0 +1,39 @@
+# ─── La striscia «Galleria» nella pagina dei progetti ───────────────────────────
+# Compare subito sotto il progetto indicato in «dopo_il_progetto» (il suo «nome»).
+# Le immagini vanno nella cartella img/: verticali, larghe circa 420 px, leggere.
+dopo_il_progetto: Labellula
+etichetta: galleria
+titolo: Il cielo di periferia, foto per foto
+testo: >-
+  Le foto astronomiche finite, tutte con almeno un'ora di luce: riprese con uno smart telescope, elaborate con
+  Siril e GraXpert e ritoccate con GIMP. Niente è aggiunto o ridisegnato.
+firma: "Foto di Dino · Seestar S50"
+link:
+  testo: Apri la galleria ↗
+  url: https://dinobaldi.github.io/nottola/galleria/#it
+foto:
+  - immagine: img/galleria-ngc281.jpg
+    oggetto: NGC 281
+    nome: Nebulosa Pacman
+    stack: 9 h 19 min
+    url: https://dinobaldi.github.io/nottola/galleria/#it-NGC281
+  - immagine: img/galleria-ic434.jpg
+    oggetto: IC 434
+    nome: Testa di Cavallo
+    stack: 2 h 51 min
+    url: https://dinobaldi.github.io/nottola/galleria/#it-IC434
+  - immagine: img/galleria-m81.jpg
+    oggetto: M 81 + M 82
+    nome: Galassia di Bode
+    stack: 3 h 16 min
+    url: https://dinobaldi.github.io/nottola/galleria/#it-M81
+  - immagine: img/galleria-ic1805.jpg
+    oggetto: IC 1805
+    nome: Nebulosa Cuore
+    stack: 1 h 56 min
+    url: https://dinobaldi.github.io/nottola/galleria/#it-IC1805
+  - immagine: img/galleria-m31.jpg
+    oggetto: M 31
+    nome: Galassia di Andromeda
+    stack: 1 h 29 min
+    url: https://dinobaldi.github.io/nottola/galleria/#it-M31

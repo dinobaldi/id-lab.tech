@@ -15,9 +15,12 @@ modificare i file direttamente dal sito di GitHub.
 |---|---|
 | un progetto (scheda, abstract, link, immagini) | `_progetti/<nome>.md` |
 | un articolo (abstract con la sua pagina e il link per leggerlo) | `_articoli/<nome>.md` |
+| i temi degli articoli (titolo e riga di spiegazione) | `_data/temi.yml` |
+| la striscia «Galleria» sotto Labellula | `_data/galleria.yml` |
 | le persone di «Chi siamo» | `_data/persone.yml` |
 | immagini e loghi | cartella `img/` |
 | il modello per un progetto nuovo | `modello-progetto.md` |
+| il modello per un articolo nuovo | `modello-articolo.md` |
 | grafica (colori, spazi) | `assets/stile.css` |
 | struttura della pagina | `index.html` (di solito non serve toccarlo) |
 
@@ -35,6 +38,23 @@ modificare i file direttamente dal sito di GitHub.
 4. Le immagini: cartella `img/` → **Add file → Upload files**. Nel progetto scrivi `img/nome-del-file.jpg`.
    Meglio JPG larghi circa 1200 px (pesano poco); per i loghi va bene anche SVG o PNG quadrato.
 5. Aggiungi il tuo nome e i tuoi progetti in `_data/persone.yml`.
+
+## Aggiungere un articolo
+1. Apri `modello-articolo.md`, copia tutto il testo.
+2. Nella cartella `_articoli` crea un file nuovo (per esempio `mio-articolo.md`) e incolla: il nome del file diventa
+   l'indirizzo, `id-lab.tech/articoli/mio-articolo/`.
+3. Scegli il **tema**: decide in quale gruppo della home compare l'articolo. I temi sono in `_data/temi.yml`:
+   `archivio` (Archivio fotografico, Labellula), `astrofotografia`, `hardware` (Hardware e stampa 3D).
+   Dentro ogni tema i più recenti (campo `date`) vengono per primi.
+4. Per un tema nuovo aggiungi un blocco in `_data/temi.yml` (tema, titolo, testo): compare da solo nella home,
+   appena c'è almeno un articolo. Un articolo senza tema, o con un tema non in elenco, finisce in «Altri articoli».
+
+## Le sezioni di un progetto e la galleria
+- Un progetto può mostrare le sue pagine come **tessere** con immagine (campo `pagine`, come la cupola) oppure come
+  **sezioni**, una riga ciascuna con una frase e i link (campo `sezioni`, come Nottola). Il modello li ha entrambi.
+- La striscia **Galleria** si cambia in `_data/galleria.yml`: titolo, testo, link e le foto (immagine verticale
+  larga circa 420 px in `img/`, nome dell'oggetto, tempo di stack, link alla foto). `dopo_il_progetto` dice
+  sotto quale progetto compare.
 
 ## Le tre regole per non rompere niente
 - **Gli spazi contano** nei campi: i rientri vanno fatti con 2 spazi, mai con il tasto Tab.

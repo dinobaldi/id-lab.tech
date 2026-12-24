@@ -1,0 +1,20 @@
+# ─── I temi degli articoli, nell'ordine in cui compaiono ───────────────────────
+# Ogni articolo in _articoli/ sceglie il suo con il campo «tema:» (il valore di «tema» qui sotto).
+# Un articolo senza tema, o con un tema che non è in questo elenco, finisce in «Altri articoli».
+- tema: archivio
+  titolo: Archivio fotografico
+  progetto: Labellula
+  testo: >-
+    Labellula alla prova sulle foto di casa: come legge date e luoghi, chi riconosce nelle foto e cosa riesce a
+    fare con un computer normale.
+- tema: astrofotografia
+  titolo: Astrofotografia
+  progetto: Nottola
+  testo: >-
+    Cosa si ottiene davvero da un cielo di periferia con uno smart telescope: tempi di posa misurati e sorprese
+    nascoste nei dati.
+- tema: hardware
+  titolo: Hardware e stampa 3D
+  progetto: Nottola
+  testo: >-
+    Pezzi progettati, stampati e provati sul telescopio, con i file da scaricare gratis.

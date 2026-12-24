@@ -2,6 +2,7 @@
 titolo: "In arrivo: i viaggi"
 sottotitolo: Le foto di più cartelle rimesse in fila per viaggio, giorno e tappa
 etichetta: "anteprima · Labellula"
+tema: archivio
 colore: "#5eead4"
 date: 2026-12-23
 sommario: "La prossima versione di Labellula prova a ricostruire i viaggi da date e posizioni delle foto. È in sviluppo, non ancora disponibile."

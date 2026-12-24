@@ -2,6 +2,7 @@
 titolo: Il nome della cartella vale oro
 sottotitolo: Come Labellula decide dove e quando è stata scattata una foto
 etichetta: "articolo · Labellula"
+tema: archivio
 colore: "#5eead4"
 date: 2026-12-23
 sommario: "La stessa foto in cartelle diverse: cosa cambia nella scheda, chi vince tra GPS, data della fotocamera e nome, e dove si può sbagliare."
