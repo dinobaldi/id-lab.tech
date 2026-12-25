@@ -20,7 +20,7 @@ link:
 approfondisci:                  # riquadro in evidenza in fondo alla scheda (facoltativo)
   titolo: Appassionato di astronomia?
   testo: >-
-    Sul sito di Nottola trovi tutto in 5 lingue: la galleria, il confronto su 29 oggetti, le misure del cielo, gli
+    Sul sito di Nottola trovi tutto in 5 lingue: la galleria, le guide passo passo, il confronto su 29 oggetti, le misure del cielo, gli
     approfondimenti, il sistema solare, le osservazioni e il telescopio in diretta.
   testo_link: Approfondisci su Nottola
   url: https://dinobaldi.github.io/nottola/
@@ -44,9 +44,15 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
   - titolo: Elaborare
     sottotitolo: dalle pose alla foto
     testo: >-
-      Gli stessi file elaborati in automatico da due catene diverse e confrontati coppia per coppia, allineati
-      sulle stelle e senza ritocchi: ora su 29 oggetti.
+      Due guide passo passo per chi comincia, dai programmi più semplici a Siril a mano, i ritocchi finali con
+      GIMP e il confronto tra le due catene automatiche su 29 oggetti, coppia per coppia e senza ritocchi.
     link:
+      - testo: StackingWizard e AstroWizard, passo passo
+        url: https://dinobaldi.github.io/nottola/wizard/#it
+      - testo: Siril a mano, senza script
+        url: https://dinobaldi.github.io/nottola/siril/#it
+      - testo: Ritocchi finali con GIMP
+        url: https://dinobaldi.github.io/nottola/gimp/#it
       - testo: StackingWizard e AstroWizard vs Siril
         url: https://dinobaldi.github.io/nottola/confronto/#it
   - titolo: Scoprire
