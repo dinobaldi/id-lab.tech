@@ -32,11 +32,13 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
   - titolo: Riprendere
     sottotitolo: dal telescopio alle pose
     testo: >-
-      Come si porta a casa una notte di pose: il Seestar comandato in remoto, la scelta della montatura e quanto
-      tempo serve davvero su un oggetto.
+      Come si porta a casa una notte di pose: il Seestar comandato in remoto, un secondo filtro davanti
+      all'obiettivo, la scelta della montatura e quanto tempo serve davvero su un oggetto.
     link:
       - testo: Controllare il Seestar S50 con N.I.N.A.
         url: https://dinobaldi.github.io/nottola/seestar-nina/#it
+      - testo: Il filtro SV220 sul Seestar S50
+        url: https://dinobaldi.github.io/nottola/sv220/#it
       - testo: "M 33: altazimutale o polare?"
         url: https://dinobaldi.github.io/nottola/confronto/m33/#it
       - testo: "PacMan: dare tempo al tempo"
@@ -87,6 +89,14 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
         url: https://dinobaldi.github.io/nottola/stampe3d/#it
       - testo: Nottola all-sky con Raspberry Pi
         url: https://dinobaldi.github.io/nottola-allsky/
+  - titolo: Memoria
+    sottotitolo: prima degli smart telescope
+    testo: >-
+      Com'era l'astronomia da queste parti prima dei telescopi intelligenti: serate in collina, foto su pellicola
+      e il sito di un gruppo di astrofili del 2001-2002, ricostruito e di nuovo in linea.
+    link:
+      - testo: Il vecchio sito del GAP
+        url: https://dinobaldi.github.io/nottola/gap/#it
   - titolo: In diretta
     sottotitolo: il cielo e il telescopio, adesso
     testo: >-
@@ -110,5 +120,5 @@ catalogo Gaia dall'altra. Le coppie sono allineate sulle stelle e confrontate og
 
 Dalle stesse riprese si misura il cielo (Bortle 7, 18,5 mag/arcsec² senza Luna) e si ricavano i tempi di
 posa giusti per questo cielo. Le sezioni qui sotto seguono il percorso di una foto: riprendere, elaborare,
-scoprire cosa c'è nei dati, osservare Luna, Sole e pianeti, costruire i pezzi che servono e guardare il cielo in diretta. L'obiettivo: un
+scoprire cosa c'è nei dati, osservare Luna, Sole e pianeti, costruire i pezzi che servono, ricordare com'era prima e guardare il cielo in diretta. L'obiettivo: un
 progetto open source e didattico per chi comincia, dai ragazzi agli appassionati.
