@@ -32,9 +32,12 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
   - titolo: Riprendere
     sottotitolo: dal telescopio alle pose
     testo: >-
-      Come si porta a casa una notte di pose: il Seestar comandato in remoto, un secondo filtro davanti
-      all'obiettivo, la scelta della montatura e quanto tempo serve davvero su un oggetto.
+      Come si porta a casa una notte di pose: il telescopio messo in polare con il telefono, il Seestar comandato
+      in remoto, un secondo filtro davanti all'obiettivo, la scelta della montatura e quanto tempo serve davvero su
+      un oggetto.
     link:
+      - testo: "Stazionamento polare: ti guida il telefono"
+        url: https://dinobaldi.github.io/nottola/polare/#it
       - testo: Controllare il Seestar S50 con N.I.N.A.
         url: https://dinobaldi.github.io/nottola/seestar-nina/#it
       - testo: Il filtro SV220 sul Seestar S50
