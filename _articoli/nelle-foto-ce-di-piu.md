@@ -3,6 +3,7 @@ titolo: "Nelle foto c'è di più"
 sottotitolo: Satelliti, razzi e asteroidi passati per caso davanti al telescopio
 etichetta: "articolo · Nottola"
 tema: astrofotografia
+ordine: 90
 colore: "#a78bfa"
 date: 2026-12-24 12:30:00 +0100
 sommario: "Quasi quindicimila pose riguardate da un programma: 67 strisce lasciate da 55 oggetti, dai satelliti sovietici agli stadi di razzo, più due asteroidi."

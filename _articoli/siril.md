@@ -3,6 +3,7 @@ titolo: Siril a mano, senza script
 sottotitolo: La stessa notte, ma stavolta gli ingranaggi li giri tu
 etichetta: "guida · Nottola"
 tema: astrofotografia
+ordine: 70
 colore: "#a78bfa"
 date: 2026-12-25 12:10:00 +0100
 sommario: "Il passo successivo, per chi vuole capire: tredici passi, i valori da cui partire, gli errori tipici e a che cosa servono GraXpert, StarNet e i cataloghi."

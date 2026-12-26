@@ -3,6 +3,7 @@ titolo: StackingWizard e AstroWizard, passo passo
 sottotitolo: Dalle pose del Seestar alla foto finita, un pulsante alla volta
 etichetta: "guida · Nottola"
 tema: astrofotografia
+ordine: 60
 colore: "#a78bfa"
 date: 2026-12-25 12:20:00 +0100
 sommario: "Il punto di partenza se è la tua prima volta: dalle pose del Seestar alla foto finita, un pulsante alla volta, con che cosa fa ogni strumento e quando lasciarlo stare."

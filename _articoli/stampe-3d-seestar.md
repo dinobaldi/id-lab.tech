@@ -3,6 +3,7 @@ titolo: "Tre pezzi da stampare per il Seestar S50"
 sottotitolo: Un paraluce che si sfila da solo, un mirino con gli attacchi e un leggio che trova il polo
 etichetta: "articolo · Nottola"
 tema: hardware
+ordine: 10
 colore: "#a78bfa"
 date: 2026-12-24 12:00:00 +0100
 sommario: "Paraluce e mirino stampati e provati sul telescopio, più i tappi antipolvere e un leggio polare alla tua latitudine: file gratuiti."

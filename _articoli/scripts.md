@@ -3,6 +3,7 @@ titolo: Il tuo primo script per lo smart telescope
 sottotitolo: Piccoli programmi in Python spiegati a chi comincia, e una raccolta di 32 strumenti gratuiti
 etichetta: "articolo · Nottola"
 tema: programmare
+ordine: 10
 colore: "#a78bfa"
 date: 2026-12-26 18:00:00 +0100
 sommario: "Tre script da dieci righe spiegati a chi non ha mai programmato, con risultati veri, e da lì una raccolta di 32 strumenti gratuiti: riprese, elaborazione, misure, pianeti."

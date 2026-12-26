@@ -5,7 +5,8 @@
 titolo: "Titolo dell'articolo"
 sottotitolo: Una riga che dice di cosa parla
 etichetta: "articolo · Nome del progetto"   # la scritta piccola sopra il titolo
-tema: astrofotografia           # dove compare nella home: archivio, astrofotografia, hardware (elenco in _data/temi.yml)
+tema: astrofotografia           # dove compare nella home: archivio, astrofotografia, hardware, programmare, memoria (elenco in _data/temi.yml)
+ordine: 10                      # posizione dentro il tema: stesso ordine del sito del progetto (10, 20, 30… lascia spazio)
 colore: "#a78bfa"               # di solito il colore del progetto
 date: 2026-12-24                # i più recenti compaiono per primi nel loro tema
 sommario: "Due righe per la tessera nella home: cosa si scopre leggendo."

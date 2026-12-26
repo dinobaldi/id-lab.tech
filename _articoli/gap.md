@@ -3,6 +3,7 @@ titolo: Il vecchio sito del GAP
 sottotitolo: "2001-2002: pellicola, colline e pagine web fatte in casa"
 etichetta: "memoria · Nottola"
 tema: memoria
+ordine: 10
 colore: "#a78bfa"
 date: 2026-12-26 13:50:00 +0100
 sommario: "Il Gruppo Astrofili Pavese nel 2001-2002: serate in collina, foto su pellicola e pagine web fatte in casa. Il sito di allora, ricostruito e di nuovo in linea."

@@ -3,6 +3,7 @@ titolo: "PacMan: dare tempo al tempo"
 sottotitolo: Quattro notti in un anno sulla nebulosa NGC 281, con uno smart telescope
 etichetta: "articolo · Nottola"
 tema: astrofotografia
+ordine: 50
 colore: "#a78bfa"
 date: 2026-12-23
 sommario: "Quattro notti, 1.676 pose e 9 ore e 19 minuti di luce su NGC 281: cosa si guadagna davvero continuando ad accumulare."

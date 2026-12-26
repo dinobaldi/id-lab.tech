@@ -45,7 +45,8 @@ modificare i file direttamente dal sito di GitHub.
    l'indirizzo, `id-lab.tech/articoli/mio-articolo/`.
 3. Scegli il **tema**: decide in quale gruppo della home compare l'articolo. I temi sono in `_data/temi.yml`:
    `archivio` (Archivio fotografico, Labellula), `astrofotografia`, `hardware` (Hardware e stampa 3D).
-   Dentro ogni tema i più recenti (campo `date`) vengono per primi.
+   Dentro ogni tema decide il campo `ordine` (10, 20, 30…): segue l'ordine del sito del progetto,
+   cioè le sezioni di Nottola o l'elenco articoli di labellula.it. Ogni articolo deve averlo.
 4. Per un tema nuovo aggiungi un blocco in `_data/temi.yml` (tema, titolo, testo): compare da solo nella home,
    appena c'è almeno un articolo. Un articolo senza tema, o con un tema non in elenco, finisce in «Altri articoli».
 

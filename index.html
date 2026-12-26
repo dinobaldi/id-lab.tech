@@ -146,7 +146,7 @@
       {%- assign temi_noti = "" %}
       {%- for t in site.data.temi %}
       {%- assign temi_noti = temi_noti | append: "|" | append: t.tema %}
-      {%- assign del_tema = articoli | where: "tema", t.tema %}
+      {%- assign del_tema = articoli | where: "tema", t.tema | sort: "ordine" %}
       {%- if del_tema.size > 0 %}
       <div class="tema" id="articoli-{{ t.tema }}">
         <h3>{{ t.titolo }}{% if t.progetto %} <small>{{ t.progetto }}</small>{% endif %}</h3>
