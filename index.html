@@ -33,7 +33,7 @@
         intelligenza artificiale in locale, fotografia, astronomia, stampa 3D. Tutto libero e aperto, quando possibile.</p>
       <div class="scorciatoie">
 {%- for p in progetti %}{% if p.approfondisci %}
-        <a href="{{ p.approfondisci.url }}" target="_blank" rel="noopener" style="--accento: {{ p.colore | default: '#5eead4' }};"><small>{{ p.nome }}</small>{{ p.approfondisci.url | remove: "https://" | remove: "http://" | remove_last: "/" }} ↗</a>
+        <a href="{{ p.approfondisci.url }}" target="_blank" rel="noopener" style="--accento: {{ p.colore | default: '#5eead4' }};"><small>{{ p.nome }}</small>{{ p.approfondisci.url | remove: "https://" | remove: "http://" | append: "@" | remove: "/@" | remove: "@" }} ↗</a>
 {%- endif %}{% endfor %}
       </div>
       <div class="prompt"><b>$</b> ls ./progetti <span>→ {{ progetti | size }} attivi, altri in arrivo</span> <span class="cursore" aria-hidden="true"></span></div>
