@@ -29,6 +29,28 @@ vetrina:
   testo_alternativo: La nebulosa Rosetta NGC 2244 ripresa con il Seestar S50
   didascalia: "NGC 2244, la nebulosa Rosetta: 1 h 58 min di stack, Seestar S50"
 sezioni:                        # una riga per sezione: titolo, di cosa parla, una frase e i link
+  - titolo: Galleria
+    sottotitolo: le foto migliori
+    testo: >-
+      Le foto migliori ottenute finora, elaborate con Siril e rifinite con GIMP: tempo di stack, notti e software di
+      ognuna, da guardare a tutto schermo.
+    link:
+      - testo: La galleria
+        url: https://dinobaldi.github.io/nottola/galleria/#it
+  - titolo: Sistema solare
+    sottotitolo: Luna, Sole e pianeti
+    testo: >-
+      Cosa riesce benissimo con uno smart telescope, cosa così così e quando conviene cambiare strumento: i siti
+      Apollo sulla Luna piena, una macchia solare più grande della Terra e diciannove pixel di Giove.
+    link:
+      - testo: Il nostro sistema solare
+        url: https://dinobaldi.github.io/nottola/sistemasolare/#it
+      - testo: Dove sono atterrati
+        url: https://dinobaldi.github.io/nottola/sistemasolare/luna/#it
+      - testo: Una macchia più grande della Terra
+        url: https://dinobaldi.github.io/nottola/sistemasolare/sole/#it
+      - testo: Diciannove pixel di Giove
+        url: https://dinobaldi.github.io/nottola/sistemasolare/pianeti/#it
   - titolo: Riprendere
     sottotitolo: dal telescopio alle pose
     testo: >-
@@ -64,24 +86,10 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
     sottotitolo: cosa si nasconde nei dati
     testo: >-
       Satelliti, stadi di razzo e asteroidi passati per caso davanti al telescopio: 67 strisce lasciate da 55
-      oggetti, in 14.828 pose.
+      oggetti in 14.828 pose, e cinque aerei riconosciuti.
     link:
       - testo: "Nelle foto c'è di più"
         url: https://dinobaldi.github.io/nottola/dipiu/#it
-  - titolo: Sistema solare
-    sottotitolo: Luna, Sole e pianeti
-    testo: >-
-      Cosa riesce benissimo con uno smart telescope, cosa così così e quando conviene cambiare strumento: i siti
-      Apollo sulla Luna piena, una macchia solare più grande della Terra e diciannove pixel di Giove.
-    link:
-      - testo: Il nostro sistema solare
-        url: https://dinobaldi.github.io/nottola/sistemasolare/#it
-      - testo: Dove sono atterrati
-        url: https://dinobaldi.github.io/nottola/sistemasolare/luna/#it
-      - testo: Una macchia più grande della Terra
-        url: https://dinobaldi.github.io/nottola/sistemasolare/sole/#it
-      - testo: Diciannove pixel di Giove
-        url: https://dinobaldi.github.io/nottola/sistemasolare/pianeti/#it
   - titolo: Costruire
     sottotitolo: hardware e stampa 3D
     testo: >-
@@ -92,14 +100,24 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
         url: https://dinobaldi.github.io/nottola/stampe3d/#it
       - testo: Nottola all-sky con Raspberry Pi
         url: https://dinobaldi.github.io/nottola-allsky/
+  - titolo: Programmare
+    sottotitolo: Python per lo smart telescope
+    testo: >-
+      Piccoli programmi in Python per chiedere di più al telescopio e alle proprie foto: tre script da dieci righe
+      spiegati a chi non ha mai programmato e una raccolta di 32 strumenti gratuiti.
+    link:
+      - testo: Il tuo primo script per lo smart telescope
+        url: https://dinobaldi.github.io/nottola/scripts/#it
   - titolo: Memoria
     sottotitolo: prima degli smart telescope
     testo: >-
-      Com'era l'astronomia da queste parti prima dei telescopi intelligenti: serate in collina, foto su pellicola
-      e il sito di un gruppo di astrofili del 2001-2002, ricostruito e di nuovo in linea.
+      Com'era l'astronomia da queste parti prima dei telescopi intelligenti: serate in collina, foto su pellicola,
+      il sito di un gruppo di astrofili del 2001-2002 ricostruito e di nuovo in linea, e l'eclissi totale del 1999.
     link:
       - testo: Il vecchio sito del GAP
         url: https://dinobaldi.github.io/nottola/gap/#it
+      - testo: L'eclissi del 1999 dal lago Balaton
+        url: https://dinobaldi.github.io/nottola/eclissi1999/#it
   - titolo: In diretta
     sottotitolo: il cielo e il telescopio, adesso
     testo: >-
@@ -122,6 +140,7 @@ due catene diverse, StackingWizard + AstroWizard da una parte e Siril con GraXpe
 catalogo Gaia dall'altra. Le coppie sono allineate sulle stelle e confrontate oggetto per oggetto, senza ritocchi.
 
 Dalle stesse riprese si misura il cielo (Bortle 7, 18,5 mag/arcsec² senza Luna) e si ricavano i tempi di
-posa giusti per questo cielo. Le sezioni qui sotto seguono il percorso di una foto: riprendere, elaborare,
-scoprire cosa c'è nei dati, osservare Luna, Sole e pianeti, costruire i pezzi che servono, ricordare com'era prima e guardare il cielo in diretta. L'obiettivo: un
+posa giusti per questo cielo. Le sezioni qui sotto partono dalla galleria e da Luna, Sole e pianeti, poi seguono
+il percorso di una foto: riprendere, elaborare, scoprire cosa c'è nei dati, costruire i pezzi che servono,
+programmare i propri strumenti, ricordare com'era prima e guardare il cielo in diretta. L'obiettivo: un
 progetto open source e didattico per chi comincia, dai ragazzi agli appassionati.
