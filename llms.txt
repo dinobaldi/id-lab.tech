@@ -1,0 +1,18 @@
+---
+layout: null
+---
+# ID Lab
+
+> ID Lab (https://id-lab.tech) è un laboratorio di famiglia: progetti fatti per passione su intelligenza artificiale in locale, fotografia, astronomia e stampa 3D. Sito in italiano.
+
+Labellula e Nottola sono di Dino Baldi.
+
+## Progetti
+{% assign progetti = site.progetti | sort: "ordine" %}{% for p in progetti %}{% unless p.nascosto %}
+- {{ p.nome }}: {{ p.motto }}{% if p.approfondisci %} {{ p.approfondisci.url }}{% endif %}
+{%- endunless %}{% endfor %}
+
+## Articoli
+{% assign articoli = site.articoli | sort: "date" | reverse %}{% for a in articoli %}{% unless a.nascosto %}
+- [{{ a.titolo }}](https://id-lab.tech{{ a.url }}): {{ a.sommario }}
+{%- endunless %}{% endfor %}

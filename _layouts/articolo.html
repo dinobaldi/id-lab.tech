@@ -11,6 +11,17 @@
 <meta property="og:url" content="https://id-lab.tech{{ page.url }}">
 <meta property="og:image" content="https://id-lab.tech{{ page.immagine }}">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="ID Lab">
+<meta property="og:locale" content="it_IT">
+<link rel="canonical" href="https://id-lab.tech{{ page.url }}">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "Article", "headline": {{ page.titolo | jsonify }}, "description": {{ page.sommario | jsonify }}, "image": "https://id-lab.tech{{ page.immagine }}", "datePublished": "{{ page.date | date_to_xmlschema }}", "inLanguage": "it"{% unless page.a_cura_di and page.a_cura_di != "Dino" %}, "author": {"@type": "Person", "name": "Dino Baldi", "url": "https://github.com/dinobaldi"}{% endunless %}, "mainEntityOfPage": "https://id-lab.tech{{ page.url }}", "publisher": {"@type": "Organization", "@id": "https://id-lab.tech/#idlab", "name": "ID Lab", "url": "https://id-lab.tech/"}{% if page.leggi %}, "isBasedOn": {{ page.leggi | jsonify }}{% endif %}},
+ {"@type": "BreadcrumbList", "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "ID Lab", "item": "https://id-lab.tech/"},
+  {"@type": "ListItem", "position": 2, "name": {{ page.titolo | jsonify }}, "item": "https://id-lab.tech{{ page.url }}"}]}
+]}
+</script>
 <meta name="theme-color" content="#0b1016">
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="stylesheet" href="/assets/stile.css">

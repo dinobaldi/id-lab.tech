@@ -14,6 +14,21 @@
 <meta property="og:title" content="ID Lab · progetti fatti per passione">
 <meta property="og:description" content="Software libero e sperimentazioni fatte per passione e per imparare.">
 <meta property="og:url" content="https://id-lab.tech/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ID Lab">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://id-lab.tech/img/nottola-rosetta.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://id-lab.tech/">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "Organization", "@id": "https://id-lab.tech/#idlab", "name": "ID Lab", "url": "https://id-lab.tech/", "logo": "https://id-lab.tech/img/favicon.svg", "description": {{ site.description | jsonify }}, "member": {"@type": "Person", "name": "Dino Baldi", "url": "https://github.com/dinobaldi"}},
+ {"@type": "WebSite", "@id": "https://id-lab.tech/#sito", "name": "ID Lab", "url": "https://id-lab.tech/", "inLanguage": "it", "publisher": {"@id": "https://id-lab.tech/#idlab"}}
+{%- for p in progetti %},
+ {"@type": "CreativeWork", "name": {{ p.nome | jsonify }}, "description": {{ p.motto | jsonify }}{% if p.approfondisci %}, "url": {{ p.approfondisci.url | jsonify }}{% endif %}, "publisher": {"@id": "https://id-lab.tech/#idlab"}}
+{%- endfor %}
+]}
+</script>
 <meta name="theme-color" content="#0b1016">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="stylesheet" href="assets/stile.css">
@@ -99,7 +114,7 @@
             <div class="tessere">
               {%- for s in p.pagine %}
               <a class="tessera" href="{{ s.url }}" target="_blank" rel="noopener">
-                {% if s.immagine %}<img src="{{ s.immagine }}" alt="" loading="lazy">{% endif %}
+                {% if s.immagine %}<img src="{{ s.immagine }}" alt="{{ s.titolo | escape }}" loading="lazy">{% endif %}
                 <div><b>{{ s.titolo }}</b><p>{{ s.testo }}</p><span class="vai">{{ s.vai | default: "apri →" }}</span></div>
               </a>
               {%- endfor %}
@@ -154,7 +169,7 @@
         <div class="tessere">
 {%- for a in del_tema %}
           <a class="tessera" style="--accento: {{ a.colore | default: '#5eead4' }};" href="{{ a.url }}">
-            <img src="{{ a.immagine }}" alt="" loading="lazy">
+            <img src="{{ a.immagine }}" alt="{{ a.testo_alternativo | default: a.titolo | escape }}" loading="lazy">
             <div><b>{{ a.titolo }}</b><p>{{ a.sommario }}</p><span class="vai">leggi l'abstract →</span></div>
           </a>
 {%- endfor %}
@@ -172,7 +187,7 @@
 {%- assign chiave = "|" | append: a.tema | append: "|" %}
 {%- unless a.tema and temi_noti contains chiave %}
           <a class="tessera" style="--accento: {{ a.colore | default: '#5eead4' }};" href="{{ a.url }}">
-            <img src="{{ a.immagine }}" alt="" loading="lazy">
+            <img src="{{ a.immagine }}" alt="{{ a.testo_alternativo | default: a.titolo | escape }}" loading="lazy">
             <div><b>{{ a.titolo }}</b><p>{{ a.sommario }}</p><span class="vai">leggi l'abstract →</span></div>
           </a>
 {%- endunless %}
