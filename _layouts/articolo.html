@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.titolo }} · ID Lab</title>
+<title>{{ page.titolo }} · Id-Lab</title>
 <meta name="description" content="{{ page.sommario | escape }}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{{ page.titolo | escape }}">
@@ -11,14 +11,14 @@
 <meta property="og:url" content="https://id-lab.tech{{ page.url }}">
 <meta property="og:image" content="https://id-lab.tech{{ page.immagine }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:site_name" content="ID Lab">
+<meta property="og:site_name" content="Id-Lab">
 <meta property="og:locale" content="it_IT">
 <link rel="canonical" href="https://id-lab.tech{{ page.url }}">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [
- {"@type": "Article", "headline": {{ page.titolo | jsonify }}, "description": {{ page.sommario | jsonify }}, "image": "https://id-lab.tech{{ page.immagine }}", "datePublished": "{{ page.date | date_to_xmlschema }}", "inLanguage": "it"{% unless page.a_cura_di and page.a_cura_di != "Dino" %}, "author": {"@type": "Person", "name": "Dino Baldi", "url": "https://github.com/dinobaldi"}{% endunless %}, "mainEntityOfPage": "https://id-lab.tech{{ page.url }}", "publisher": {"@type": "Organization", "@id": "https://id-lab.tech/#idlab", "name": "ID Lab", "url": "https://id-lab.tech/"}{% if page.leggi %}, "isBasedOn": {{ page.leggi | jsonify }}{% endif %}},
+ {"@type": "Article", "headline": {{ page.titolo | jsonify }}, "description": {{ page.sommario | jsonify }}, "image": "https://id-lab.tech{{ page.immagine }}", "datePublished": "{{ page.date | date_to_xmlschema }}", "inLanguage": "it"{% unless page.a_cura_di and page.a_cura_di != "Dino" %}, "author": {"@type": "Person", "name": "Dino Baldi", "url": "https://github.com/dinobaldi"}{% endunless %}, "mainEntityOfPage": "https://id-lab.tech{{ page.url }}", "publisher": {"@type": "Organization", "@id": "https://id-lab.tech/#idlab", "name": "Id-Lab", "url": "https://id-lab.tech/"}{% if page.leggi %}, "isBasedOn": {{ page.leggi | jsonify }}{% endif %}},
  {"@type": "BreadcrumbList", "itemListElement": [
-  {"@type": "ListItem", "position": 1, "name": "ID Lab", "item": "https://id-lab.tech/"},
+  {"@type": "ListItem", "position": 1, "name": "Id-Lab", "item": "https://id-lab.tech/"},
   {"@type": "ListItem", "position": 2, "name": {{ page.titolo | jsonify }}, "item": "https://id-lab.tech{{ page.url }}"}]}
 ]}
 </script>
@@ -43,7 +43,7 @@
     {% if page.a_cura_di %}<div class="chi">a cura di <b>{{ page.a_cura_di }}</b></div>{% endif %}
   </main>
   <footer>
-    <span>© {{ site.time | date: "%Y" }} ID Lab · fatto per passione</span>
+    <span>© {{ site.time | date: "%Y" }} Id-Lab · fatto per passione</span>
     <span><a href="/">tutti i progetti</a></span>
   </footer>
 </div>
