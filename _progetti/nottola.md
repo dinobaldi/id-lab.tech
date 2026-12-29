@@ -72,7 +72,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
     sottotitolo: dalle pose alla foto
     testo: >-
       Due guide passo passo per chi comincia, dai programmi più semplici a Siril a mano, i ritocchi finali con
-      GIMP e il confronto tra le due catene automatiche su 29 oggetti, coppia per coppia e senza ritocchi.
+      GIMP, una prova su quali pose tenere e il confronto tra le due catene automatiche su 29 oggetti, coppia per coppia e senza ritocchi.
     link:
       - testo: StackingWizard e AstroWizard, passo passo
         url: https://dinobaldi.github.io/nottola/wizard/#it
@@ -80,6 +80,8 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
         url: https://dinobaldi.github.io/nottola/siril/#it
       - testo: Ritocchi finali con GIMP
         url: https://dinobaldi.github.io/nottola/gimp/#it
+      - testo: Più pose o pose migliori?
+        url: https://dinobaldi.github.io/nottola/pose/#it
       - testo: StackingWizard e AstroWizard vs Siril
         url: https://dinobaldi.github.io/nottola/confronto/#it
   - titolo: Scoprire
