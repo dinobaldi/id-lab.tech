@@ -24,3 +24,7 @@ passi di AstroWizard, dal ritaglio allo stretch fino al salvataggio. Per ogni st
 lasciarlo stare, con quattro parole di base, gli aiutanti gratuiti GraXpert e StarNet e una tabella dei problemi
 tipici con il rimedio. Niente script e niente righe di comando: è il punto di partenza, prima di
 [Siril a mano](https://dinobaldi.github.io/nottola/siril/#it).
+
+Non hai ancora pose tue? Le 462 pose FITS usate nella guida sono su [Zenodo](https://zenodo.org/records/25801448) con licenza
+CC BY 4.0, a disposizione di chiunque: puoi rifare gli stessi passi con lo stesso materiale, esercitarti o
+elaborarle a modo tuo, citando la fonte.

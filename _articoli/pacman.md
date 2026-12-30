@@ -21,3 +21,7 @@ di periferia e tre volte su quattro con una Luna ingombrante.
 I numeri dicono che le ore si sommano davvero: passando da 3 ore e mezza a 9 ore e 19 il rapporto segnale/rumore
 migliora di circa 1,6 volte, quanto promette la teoria. Per raddoppiarlo, però, serve il quadruplo del tempo.
 Nell'articolo ci sono i ritagli ingranditi a confronto, gli imprevisti della notte e i limiti della misura.
+
+Le pose FITS di una delle quattro notti, quella del 31 dicembre 2025, sono su [Zenodo](https://zenodo.org/records/25801448):
+462 pose da 20 secondi, 2 ore e 34 minuti, con licenza CC BY 4.0. Sono a disposizione di chiunque per prove,
+esercizi ed elaborazioni, citando la fonte.

@@ -23,3 +23,7 @@ tra conversione, allineamento delle stelle e somma. Nella seconda lo stack diven
 gradiente, colori calibrati sulle stelle, stretch e rifinitura. In fondo si mette ordine tra gli aiutanti di cui
 si sente sempre parlare: GraXpert, StarNet, i cataloghi Gaia e gli script. È il passo successivo a
 [StackingWizard e AstroWizard](https://dinobaldi.github.io/nottola/wizard/#it), per chi vuole capire.
+
+Non hai ancora pose tue? Le 462 pose FITS usate nella guida sono su [Zenodo](https://zenodo.org/records/25801448) con licenza
+CC BY 4.0, a disposizione di chiunque: puoi rifare gli stessi passi con lo stesso materiale, esercitarti o
+elaborarle a modo tuo, citando la fonte.
