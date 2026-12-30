@@ -3,7 +3,7 @@ titolo: Più pose o pose migliori?
 sottotitolo: Una prova su 460 pose della Nebulosa di Orione, sommate in modi diversi
 etichetta: "articolo · Nottola"
 tema: astrofotografia
-ordine: 85
+ordine: 100
 colore: "#a78bfa"
 date: 2026-12-29 17:40:00 +0100
 sommario: "Nove minuti scelti bene battono un'ora e un quarto. Una prova su 460 pose della Nebulosa di Orione mostra da che cosa dipende il rumore, da che cosa il dettaglio, e quali pose tenere."

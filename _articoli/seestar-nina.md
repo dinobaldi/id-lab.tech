@@ -3,7 +3,7 @@ titolo: Controllare il Seestar S50 con N.I.N.A.
 sottotitolo: Uno smart telescope da notte intera, e quanto ci si guadagna davvero
 etichetta: "guida · Nottola"
 tema: astrofotografia
-ordine: 20
+ordine: 60
 colore: "#a78bfa"
 date: 2026-12-26 19:00:00 +0100
 sommario: "La guida per comandare il Seestar da PC con N.I.N.A. (configurazione, script, trappole) e il confronto con l'app su IC 434 e M 31: tempo perso, luce nello stack, dettagli a confronto."

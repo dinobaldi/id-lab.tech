@@ -3,7 +3,7 @@ titolo: Ritocchi finali con GIMP
 sottotitolo: Un percorso guidato, un menu alla volta, per chi vuole di più dal suo smart telescope
 etichetta: "guida · Nottola"
 tema: astrofotografia
-ordine: 80
+ordine: 90
 colore: "#a78bfa"
 date: 2026-12-26 19:10:00 +0100
 sommario: "Un percorso guidato, un menu alla volta, per chi vuole di più dalla foto dell'app ma teme i programmi complessi: otto passi, con la foto di prova da scaricare e gli errori da evitare."
