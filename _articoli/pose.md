@@ -22,4 +22,6 @@ del Trapezio si separano meglio che con tutte le pose insieme.
 Ma le poche pose costano: ai bordi della nebulosa il rumore sale e le stelline più deboli spariscono.
 L'articolo spiega perché alcune pose vengono mosse, quando conviene tenerle quasi tutte e quando la metà
 migliore, come fare la scelta in Siril e come unire due somme, una per i veli deboli e una per il dettaglio,
-in una M 42 da 1.307 pose.
+in una M 42 da 1.307 pose. Le pose originali in FITS, con i dark, sono su
+[Zenodo](https://zenodo.org/records/25767096) con licenza CC BY 4.0: chiunque può scaricarle per rifare la
+prova, esercitarsi o elaborarle a modo suo, citando la fonte.

@@ -79,6 +79,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
     testo: >-
       Due guide passo passo per chi comincia, dai programmi più semplici a Siril a mano, i ritocchi finali con
       GIMP, una prova su quali pose tenere e il confronto tra le due catene automatiche su 29 oggetti, coppia per coppia e senza ritocchi.
+      Le 1.307 pose FITS di M 42 sono su Zenodo, a disposizione di chiunque per prove, esercizi ed elaborazioni.
     link:
       - testo: StackingWizard e AstroWizard, passo passo
         url: https://dinobaldi.github.io/nottola/wizard/#it
@@ -90,6 +91,9 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
         url: https://dinobaldi.github.io/nottola/pose/#it
       - testo: StackingWizard e AstroWizard vs Siril
         url: https://dinobaldi.github.io/nottola/confronto/#it
+      - testo: "Dati: le pose di M 42 su Zenodo"
+        url: https://zenodo.org/records/25767096
+        numero: false             # non è un articolo: niente numero
   - titolo: Scoprire
     url: https://dinobaldi.github.io/nottola/#it-scoprire
     sottotitolo: cosa si nasconde nei dati

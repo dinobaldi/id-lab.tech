@@ -105,7 +105,7 @@
                 {%- assign sn = forloop.index %}
                 <div class="sez-tit">{% if z.url %}<a href="{{ z.url }}" target="_blank" rel="noopener"><b><span class="num">{{ sn }}.</span> {{ z.titolo }} ↗</b></a>{% else %}<b><span class="num">{{ sn }}.</span> {{ z.titolo }}</b>{% endif %}{% if z.sottotitolo %}<small>{{ z.sottotitolo }}</small>{% endif %}</div>
                 <p>{{ z.testo }}</p>
-                <div class="sez-link">{% for l in z.link %}<a href="{{ l.url }}" target="_blank" rel="noopener"><span class="num">{{ sn }}.{{ forloop.index }}</span> {{ l.testo }} →</a>{% endfor %}</div>
+                <div class="sez-link">{% assign ln = 0 %}{% for l in z.link %}<a href="{{ l.url }}" target="_blank" rel="noopener">{% if l.numero != false %}{% assign ln = ln | plus: 1 %}<span class="num">{{ sn }}.{{ ln }}</span> {% endif %}{{ l.testo }} →</a>{% endfor %}</div>
               </div>
               {%- endfor %}
             </div>

@@ -32,6 +32,7 @@ vetrina:                        # immagine grande a destra (facoltativa)
 # sezioni:                      # in alternativa alle tessere: una riga per sezione, con una frase e i link (numeri 1, 1.1… automatici, seguono l'ordine)
 #   - titolo: Riprendere
 #     url: https://…/#sezione        # facoltativo: rende cliccabile il titolo della sezione
+#     (nei link, numero: false toglie il numero a un link che non è un articolo)
 #     sottotitolo: dal telescopio alle pose
 #     testo: Una frase che spiega cosa c'è in questa sezione.
 #     link:
