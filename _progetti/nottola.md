@@ -30,6 +30,7 @@ vetrina:
   didascalia: "NGC 2244, la nebulosa Rosetta: 1 h 58 min di stack, Seestar S50"
 sezioni:                        # una riga per sezione: titolo, di cosa parla, una frase e i link
   - titolo: Galleria
+    url: https://dinobaldi.github.io/nottola/#it-galleria
     sottotitolo: le foto migliori
     testo: >-
       Le foto migliori ottenute finora, elaborate con Siril e rifinite con GIMP: tempo di stack, notti e software di
@@ -38,6 +39,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: La galleria
         url: https://dinobaldi.github.io/nottola/galleria/#it
   - titolo: Sistema solare
+    url: https://dinobaldi.github.io/nottola/#it-sistemasolare
     sottotitolo: Luna, Sole e pianeti
     testo: >-
       Cosa riesce benissimo con uno smart telescope, cosa così così e quando conviene cambiare strumento: i siti
@@ -52,6 +54,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: Diciannove pixel di Giove
         url: https://dinobaldi.github.io/nottola/sistemasolare/pianeti/#it
   - titolo: Riprendere
+    url: https://dinobaldi.github.io/nottola/#it-riprendere
     sottotitolo: dal telescopio alle pose
     testo: >-
       Come si porta a casa una notte di pose: il telescopio messo in polare con il telefono, la scelta della
@@ -71,6 +74,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: Controllare il Seestar S50 con N.I.N.A.
         url: https://dinobaldi.github.io/nottola/seestar-nina/#it
   - titolo: Elaborare
+    url: https://dinobaldi.github.io/nottola/#it-elaborare
     sottotitolo: dalle pose alla foto
     testo: >-
       Due guide passo passo per chi comincia, dai programmi più semplici a Siril a mano, i ritocchi finali con
@@ -87,6 +91,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: StackingWizard e AstroWizard vs Siril
         url: https://dinobaldi.github.io/nottola/confronto/#it
   - titolo: Scoprire
+    url: https://dinobaldi.github.io/nottola/#it-scoprire
     sottotitolo: cosa si nasconde nei dati
     testo: >-
       Satelliti, stadi di razzo e asteroidi passati per caso davanti al telescopio: 67 strisce lasciate da 55
@@ -95,6 +100,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: "Nelle foto c'è di più"
         url: https://dinobaldi.github.io/nottola/dipiu/#it
   - titolo: Costruire
+    url: https://dinobaldi.github.io/nottola/#it-costruire
     sottotitolo: hardware e stampa 3D
     testo: >-
       Pezzi stampati e provati sul Seestar, e una camera all-sky fatta con un Raspberry Pi 4, una camera HQ e un
@@ -105,6 +111,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: Nottola all-sky con Raspberry Pi
         url: https://dinobaldi.github.io/nottola-allsky/
   - titolo: Programmare
+    url: https://dinobaldi.github.io/nottola/#it-programmare
     sottotitolo: Python per lo smart telescope
     testo: >-
       Piccoli programmi in Python per chiedere di più al telescopio e alle proprie foto: tre script da dieci righe
@@ -113,6 +120,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: Il tuo primo script per lo smart telescope
         url: https://dinobaldi.github.io/nottola/scripts/#it
   - titolo: Memoria
+    url: https://dinobaldi.github.io/nottola/#it-memoria
     sottotitolo: prima degli smart telescope
     testo: >-
       Com'era l'astronomia da queste parti prima dei telescopi intelligenti: serate in collina, foto su pellicola,
@@ -123,6 +131,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       - testo: L'eclissi del 1999 dal lago Balaton
         url: https://dinobaldi.github.io/nottola/eclissi1999/#it
   - titolo: In diretta
+    url: https://dinobaldi.github.io/nottola/#it-diretta
     sottotitolo: il cielo e il telescopio, adesso
     testo: >-
       Il cielo ripreso ogni 10 minuti e, quando il telescopio lavora, lo stack della notte aggiornato ogni 5

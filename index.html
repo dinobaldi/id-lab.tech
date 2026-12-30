@@ -102,7 +102,7 @@
             <div class="sezioni">
               {%- for z in p.sezioni %}
               <div class="sezione">
-                <div class="sez-tit"><b>{{ z.titolo }}</b>{% if z.sottotitolo %}<small>{{ z.sottotitolo }}</small>{% endif %}</div>
+                <div class="sez-tit">{% if z.url %}<a href="{{ z.url }}" target="_blank" rel="noopener"><b>{{ z.titolo }} ↗</b></a>{% else %}<b>{{ z.titolo }}</b>{% endif %}{% if z.sottotitolo %}<small>{{ z.sottotitolo }}</small>{% endif %}</div>
                 <p>{{ z.testo }}</p>
                 <div class="sez-link">{% for l in z.link %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.testo }} →</a>{% endfor %}</div>
               </div>

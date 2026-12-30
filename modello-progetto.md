@@ -31,6 +31,7 @@ vetrina:                        # immagine grande a destra (facoltativa)
   # video: https://…/video.mp4    # facoltativo: al posto dell'immagine un video (mp4), l'immagine fa da copertina
 # sezioni:                      # in alternativa alle tessere: una riga per sezione, con una frase e i link
 #   - titolo: Riprendere
+#     url: https://…/#sezione        # facoltativo: rende cliccabile il titolo della sezione
 #     sottotitolo: dal telescopio alle pose
 #     testo: Una frase che spiega cosa c'è in questa sezione.
 #     link:
