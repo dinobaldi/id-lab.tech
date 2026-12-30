@@ -140,6 +140,7 @@
   .sez-tit b { display: block; font-size: 1.05rem; color: var(--accento); }
   .sez-tit a { color: inherit; text-decoration: none; }
   .sez-tit a:hover b { text-decoration: underline; }
+  .sezione .num { font-family: var(--mono); font-weight: 400; opacity: .7; }
   .sez-tit small { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--tenue); margin-top: 2px; }
   .sezione p { margin: 0; color: #c3ccd6; font-size: .95rem; grid-column: 2; }
   .sez-link { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 6px; }

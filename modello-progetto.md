@@ -29,7 +29,7 @@ vetrina:                        # immagine grande a destra (facoltativa)
   testo_alternativo: Cosa si vede nell'immagine
   didascalia: Una riga sotto l'immagine
   # video: https://…/video.mp4    # facoltativo: al posto dell'immagine un video (mp4), l'immagine fa da copertina
-# sezioni:                      # in alternativa alle tessere: una riga per sezione, con una frase e i link
+# sezioni:                      # in alternativa alle tessere: una riga per sezione, con una frase e i link (numeri 1, 1.1… automatici, seguono l'ordine)
 #   - titolo: Riprendere
 #     url: https://…/#sezione        # facoltativo: rende cliccabile il titolo della sezione
 #     sottotitolo: dal telescopio alle pose

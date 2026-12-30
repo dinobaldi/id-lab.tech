@@ -137,7 +137,7 @@ sezioni:                        # una riga per sezione: titolo, di cosa parla, u
       Il cielo ripreso ogni 10 minuti e, quando il telescopio lavora, lo stack della notte aggiornato ogni 5
       minuti. Ogni sessione finisce poi tra le osservazioni del suo oggetto.
     link:
-      - testo: All-sky e stack dal vivo
+      - testo: All-sky in diretta
         url: https://dinobaldi.github.io/nottola-allsky/
       - testo: Osservazioni
         url: https://dinobaldi.github.io/nottola/#it-osservazioni
