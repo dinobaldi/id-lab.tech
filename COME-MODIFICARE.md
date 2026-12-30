@@ -17,6 +17,7 @@ modificare i file direttamente dal sito di GitHub.
 | un articolo (abstract con la sua pagina e il link per leggerlo) | `_articoli/<nome>.md` |
 | i temi degli articoli (titolo e riga di spiegazione) | `_data/temi.yml` |
 | la striscia «Galleria» sotto Labellula | `_data/galleria.yml` |
+| il riquadro «Ascolta il podcast» | `_data/podcast.yml` |
 | le persone di «Chi siamo» | `_data/persone.yml` |
 | immagini e loghi | cartella `img/` |
 | il modello per un progetto nuovo | `modello-progetto.md` |

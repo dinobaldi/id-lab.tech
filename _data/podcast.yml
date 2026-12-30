@@ -1,0 +1,10 @@
+# Il riquadro «Ascolta il podcast» in cima alla home. Per toglierlo basta cancellare questo file.
+titolo: Ascolta il podcast
+testo: >-
+  Una foto introvabile, una nebulosa e una cupola: in cinque minuti, come sono nati i progetti di Id-Lab.
+immagine: img/podcast.jpg
+testo_alternativo: Copertina del podcast di Id-Lab, con la Nebulosa di Orione
+url: https://open.spotify.com/show/2U5I2bWSMllzgLOxpfF4YF
+testo_link: Ascolta su Spotify
+url_inglese: https://open.spotify.com/show/0cJJZerDskmBNaPyDsujEd
+credito: Testi e analisi by Dino Baldi. Voci generate con l'intelligenza artificiale.

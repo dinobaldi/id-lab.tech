@@ -12,6 +12,12 @@ Labellula e Nottola sono di Dino Baldi.
 - {{ p.nome }}: {{ p.motto }}{% if p.approfondisci %} {{ p.approfondisci.url }}{% endif %}
 {%- endunless %}{% endfor %}
 
+{% if site.data.podcast %}## Podcast
+
+- [Id-Lab, il laboratorio di famiglia]({{ site.data.podcast.url }}): {{ site.data.podcast.testo }} In italiano, su Spotify.
+- [Id-Lab, a family workshop]({{ site.data.podcast.url_inglese }}): la versione inglese.
+- {{ site.data.podcast.credito }}
+{% endif %}
 ## Articoli
 {% assign articoli = site.articoli | sort: "date" | reverse %}{% for a in articoli %}{% unless a.nascosto %}
 - [{{ a.titolo }}](https://id-lab.tech{{ a.url }}): {{ a.sommario }}

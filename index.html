@@ -52,6 +52,21 @@
 {%- endif %}{% endfor %}
       </div>
       <div class="prompt"><b>$</b> ls ./progetti <span>→ {{ progetti | size }} attivi, altri in arrivo</span> <span class="cursore" aria-hidden="true"></span></div>
+      {%- assign pod = site.data.podcast %}
+      {%- if pod %}
+      <aside class="podcast" aria-labelledby="podcast-tit">
+        <img src="{{ pod.immagine }}" alt="{{ pod.testo_alternativo | escape }}" width="400" height="400">
+        <div class="pod-testo">
+          <h2 id="podcast-tit">{{ pod.titolo }}</h2>
+          <p>{{ pod.testo }}</p>
+          <small>{{ pod.credito }}</small>
+        </div>
+        <div class="pod-link">
+          <a class="pod-forte" href="{{ pod.url }}" target="_blank" rel="noopener">{{ pod.testo_link }} ↗</a>
+          <a href="{{ pod.url_inglese }}" target="_blank" rel="noopener" hreflang="en" lang="en">English version ↗</a>
+        </div>
+      </aside>
+      {%- endif %}
     </section>
 
     <section id="progetti">
